@@ -1,0 +1,7 @@
+Acceptance Criteria,Observed Result,Status
+Chronological validation and test evaluation,Validation and test sets evaluated separately,PASS
+Test wrong-match rate <= 2%,0.000%,PASS
+"Generate predictions for all 25,000 pending lines","25,000 predictions generated",PASS
+Final prediction file has required columns,"line_id, predicted_sku, route",PASS
+Customer-specific mapping investigated,Unique and ambiguous mappings investigated,INVESTIGATED
+Meaningful automation coverage achieved,1.152% pending automation coverage,LIMITED

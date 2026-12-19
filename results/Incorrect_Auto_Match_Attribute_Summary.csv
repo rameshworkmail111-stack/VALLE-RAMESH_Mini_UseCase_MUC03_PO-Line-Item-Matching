@@ -1,0 +1,9 @@
+Attribute,MATCH,CONFLICT,UNKNOWN
+category,5,0,0
+subcategory,5,0,0
+product_type,5,0,0
+material,1,4,0
+size,5,0,0
+length,0,0,5
+grade,1,0,4
+finish,4,1,0

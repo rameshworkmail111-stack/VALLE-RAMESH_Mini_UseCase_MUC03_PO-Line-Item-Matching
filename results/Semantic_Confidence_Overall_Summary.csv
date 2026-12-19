@@ -1,0 +1,9 @@
+Metric,Value
+Total validation records,42791.0
+Top-1 correct predictions,10201.0
+Top-1 incorrect predictions,32590.0
+Correct SKU retrieved in Top-5,17623.0
+Correct SKU retrieved in Top-10,20841.0
+Average Top-1 similarity,0.6899
+Average Top-1/Top-2 margin,0.0044
+Median Top-1/Top-2 margin,0.0026

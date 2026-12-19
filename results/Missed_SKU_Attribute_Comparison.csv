@@ -1,0 +1,9 @@
+Attribute,Comparable Records,Matches,Conflicts,Match Rate (%)
+category,8048,7562,486,93.96
+subcategory,8048,6883,1165,85.52
+product_type,8048,4979,3069,61.87
+material,8048,5396,2652,67.05
+grade,7779,4512,3267,58.0
+finish,7292,3274,4018,44.9
+size,7931,3736,4195,47.11
+length,5780,1339,4441,23.17

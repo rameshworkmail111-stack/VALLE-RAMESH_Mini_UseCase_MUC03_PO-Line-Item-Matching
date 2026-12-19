@@ -1,0 +1,6 @@
+Evaluation Cohort,Records,Model / Technique,Top-1 Accuracy (%),Top-5 Accuracy (%),Top-10 Accuracy (%)
+Full Validation,42791,TF-IDF,16.19,34.85,
+Full Validation,42791,Sentence Transformer,23.84,41.18,48.7
+Gold Set Overlap,177,Semantic Baseline,29.94,42.94,
+Gold Set Overlap,177,Top-5 Hybrid,38.98,42.94,
+Gold Set Overlap,177,Top-10 Hybrid,42.94,50.85,

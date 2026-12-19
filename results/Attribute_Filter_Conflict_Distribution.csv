@@ -1,0 +1,6 @@
+Metric,Count
+Semantic auto-match candidates,338
+Candidates with no known conflicts,333
+Candidates with one or more conflicts,5
+Correct candidates with conflicts,0
+Incorrect candidates with conflicts,5

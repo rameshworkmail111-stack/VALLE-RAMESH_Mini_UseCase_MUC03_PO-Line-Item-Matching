@@ -1,0 +1,3 @@
+Routing_Method,Auto_Matched,Correct_Auto_Matches,Incorrect_Auto_Matches,Coverage_Percent,Accuracy_Percent,Wrong_Match_Rate_Percent
+Semantic Only,338,333,5,0.79,98.521,1.479
+Semantic + Attribute Conflict Filter,333,333,0,0.778,100.0,0.0

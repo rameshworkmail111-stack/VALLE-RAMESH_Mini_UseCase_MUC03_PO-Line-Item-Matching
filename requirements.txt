@@ -1,10 +1,29 @@
-numpy
+# Core data processing
 pandas
+numpy
+
+# Data visualization
 matplotlib
 seaborn
+
+# Machine learning and evaluation
 scikit-learn
+
+# NLP and sentence embeddings
 sentence-transformers
+transformers
+tokenizers
+sentencepiece
+
+# Deep learning
 torch
-psutil
+
+# Gemini API
+google-genai
+
+# Utilities
+tqdm
+scipy
+Pillow
+ipython
 jupyter
-ipykernel

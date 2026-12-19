@@ -1,0 +1,9 @@
+Metric,Value
+Total Test Records,15670.0
+Automatically Routed,127.0
+Human Review,15543.0
+Correct Auto Matches,122.0
+Wrong Auto Matches,5.0
+Auto-Match Coverage (%),0.81
+Auto-Match Accuracy (%),96.06
+Wrong-Match Rate (%),3.94

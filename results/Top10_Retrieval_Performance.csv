@@ -1,0 +1,6 @@
+Retrieval Depth,Correct SKUs Retrieved,Total Records,Recall (%)
+Top-1,10201,42791,23.84
+Top-3,15087,42791,35.26
+Top-5,17623,42791,41.18
+Top-7,19191,42791,44.85
+Top-10,20841,42791,48.7

@@ -1,0 +1,8 @@
+Metric,Value
+Total Pending Records,25000.0
+Manual Processing Time Before Automation (Hours),833.33
+Manual Processing Time After Automation (Hours),823.73
+Estimated Processing Time Saved (Hours),9.6
+Manual Workload Reduction (%),1.15
+Automation Coverage (%),1.15
+Human Review Coverage (%),98.85

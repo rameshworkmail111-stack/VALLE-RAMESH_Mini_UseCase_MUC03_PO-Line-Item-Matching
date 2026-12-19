@@ -1,0 +1,4 @@
+Metric,Correct Records,Total Records,Accuracy_Percent
+Top-1,3725,15670,23.77
+Top-5,6480,15670,41.35
+Top-10,7622,15670,48.64

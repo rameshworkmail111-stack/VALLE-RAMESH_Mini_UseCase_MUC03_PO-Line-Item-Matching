@@ -1,0 +1,9 @@
+Metric,Value
+Total validation records,42791.0
+Auto-match records,338.0
+Human-review records,42453.0
+Correct auto-matches,333.0
+Incorrect auto-matches,5.0
+Auto-match coverage (%),0.79
+Auto-match accuracy (%),98.521
+Wrong-match rate (%),1.479
