@@ -1,0 +1,7 @@
+Attribute,Accuracy (%),Correct Predictions,Total Records,Invented Attributes,Missing Extractions
+product_type,29.2,292,1000,0,1
+material,28.4,284,1000,195,2
+size,10.0,100,1000,62,5
+length,7.5,75,1000,479,4
+grade,18.3,183,1000,111,148
+finish,30.9,309,1000,35,563

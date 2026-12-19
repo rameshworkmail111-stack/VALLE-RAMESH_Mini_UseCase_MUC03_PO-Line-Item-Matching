@@ -1,0 +1,13 @@
+Model,Attribute,Accuracy (%),Correct,Invented,Missing
+Qwen 2.5 1.5B (Local),product_type,29.2,292,0,1
+Qwen 2.5 1.5B (Local),material,28.5,285,195,2
+Qwen 2.5 1.5B (Local),size,10.6,106,62,5
+Qwen 2.5 1.5B (Local),length,8.5,85,479,4
+Qwen 2.5 1.5B (Local),grade,18.3,183,111,148
+Qwen 2.5 1.5B (Local),finish,30.9,309,35,563
+Gemini 3.5 Flash-Lite (Hosted),product_type,7.9,79,0,517
+Gemini 3.5 Flash-Lite (Hosted),material,31.0,310,3,431
+Gemini 3.5 Flash-Lite (Hosted),size,27.5,275,1,483
+Gemini 3.5 Flash-Lite (Hosted),length,53.4,534,27,246
+Gemini 3.5 Flash-Lite (Hosted),grade,30.8,308,6,534
+Gemini 3.5 Flash-Lite (Hosted),finish,32.9,329,8,454

@@ -1,0 +1,7 @@
+Attribute,Total Records,Correct,Accuracy (%),Invented,Missing
+product_type,1000,79,7.9,0,517
+material,1000,212,21.2,3,431
+size,1000,239,23.9,1,483
+length,1000,265,26.5,27,246
+grade,1000,188,18.8,6,534
+finish,1000,216,21.6,8,454

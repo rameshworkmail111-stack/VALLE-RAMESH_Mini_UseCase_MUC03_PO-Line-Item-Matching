@@ -1,0 +1,1001 @@
+line_id,gold_product_type,gold_material,gold_size,gold_length,gold_grade,gold_finish,extraction_status,product_type,material,size,length,grade,finish,inference_time_sec,all_attributes_correct
+L3110540,Coupling,Black Iron,2 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Coupler,Blk Iron,2 in NPT,X 2 LG,150 PSI,NOT STATED,2.759815216064453,False
+L3097566,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,"1.25""",GR 5,NOT STATED,2.7471301555633545,False
+L3033162,Jobber Drill Bit,Cobalt,16/64 in,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Cobalt,.75-10,X 2 LG,NOT STATED,Bright,2.7949233055114746,False
+L3173213,Hex Cap Screw,Stainless 18-8,3/8-16,2 in,18-8,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,2 in,18-8,NOT STATED,3.051457166671753,False
+L3058491,Carriage Bolt,NOT STATED,3/8-16,5 in,NOT STATED,Yellow Zinc,SUCCESS,Carriage Bolt,Steel,.375-16,"5"" LG",NOT STATED,YZ,2.6971993446350098,False
+L3000795,Hex Flange Bolt,Stainless 18-8,M16x2.0,50 mm,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.815194129943848,False
+L3161981,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Indoor/Outdoor,SUCCESS,Safety Glasses,Anti-Scratch,,,,NOT STATED,2.5593421459198,False
+L3014621,O-Ring,Buna-N,-029,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Buna,029,X 2 LG,NOT STATED,NOT STATED,2.6152822971343994,False
+L3145091,Hex Flange Bolt,NOT STATED,M12x1.75,40 mm,Class 8.8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.764065980911255,False
+L3001235,Sheet Metal Screw,Steel,#10,NOT STATED,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.767491102218628,False
+L3105328,Hex Flange Bolt,NOT STATED,1/2-13,3-1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.796761512756348,False
+L3075444,Hex Flange Bolt,NOT STATED,M6x1.0,25 mm,Class 10.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7962026596069336,False
+L3067863,Disposable Nitrile Gloves,NOT STATED,S,NOT STATED,6 mil,Blue,SUCCESS,Coupling,Blk Iron,2 in NPT,X 2 LG,NOT STATED,NOT STATED,2.6855390071868896,False
+L3155340,Hex Cap Screw,Steel,M10x1.5,16 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.823261260986328,False
+L3154227,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8369784355163574,False
+L3078045,Hex Cap Screw,NOT STATED,3/8-16,2-1/2 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,3/8-16,2 in,Grade 5,Zinc Plated,2.7607645988464355,False
+L3020794,Hex Cap Screw,Steel,7/16-14,2-1/2 in,Grade 5,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.829842567443848,False
+L3086044,Hex Flange Bolt,Steel,M24x3.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.833768844604492,False
+L3089526,Flap Disc,Zirconia,4-1/2 in,NOT STATED,60 Grit,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8222403526306152,False
+L3026049,Hex Flange Bolt,Steel,M16x2.0,20 mm,Class 10.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 10.9,Zinc Plated,2.9499168395996094,False
+L3080801,Hex Flange Bolt,Steel,3/8-16,5 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7887496948242188,False
+L3103841,Cable Tie,Nylon 6/6,11 in,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,11 in 120 lb,NOT STATED,NOT STATED,NOT STATED,2.843863248825073,False
+L3210279,Hex Flange Bolt,NOT STATED,M12x1.75,35 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.802164316177368,False
+L3007623,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.807091474533081,False
+L3132745,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.809307813644409,False
+L3023135,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Indoor/Outdoor,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.813896417617798,False
+L3052744,Flap Disc,Zirconia,115 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8126022815704346,False
+L3023982,Hex Flange Bolt,Steel,5/8-11,1 in,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.833677291870117,False
+L3185513,O-Ring,EPDM,-023,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,EPDM,70A Durometer,100/Pk,NOT STATED,NOT STATED,2.8276121616363525,False
+L3110410,Threaded Rod,Alloy Steel,#10-24,72 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8087081909179688,False
+L3195474,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,12-10 AWG,Yellow,SUCCESS,Coupling,Yellow Zinc,12-10 AWG,X 2 LG,NOT STATED,YZ,2.752238512039185,False
+L3111487,Hex Nut,Steel,3/8-16,NOT STATED,Grade 2,Plain,SUCCESS,Hex Cap Screw,Steel,3/8-16,2 in,Grade 5,Plain,2.6114211082458496,False
+L3030573,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.842358350753784,False
+L3083077,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,UNPLATED,2.921086549758911,False
+L3031402,Hex Flange Bolt,NOT STATED,1/4-20,3 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.801361083984375,False
+L3009409,Hex Flange Bolt,Steel,5/8-11,2 in,Grade 2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.834012985229492,False
+L3168490,Hex Flange Bolt,Steel,M14x2.0,100 mm,NOT STATED,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8061792850494385,False
+L3178353,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Hi Speed STL 4/64 IN,NOT STATED,4/64 IN,X 2 LG,NOT STATED,NOT STATED,3.081341505050659,False
+L3207455,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,NOT STATED,SUCCESS,Safety Glasses Anti-Fog PC,PC,,,,NOT STATED,2.59557843208313,False
+L3083739,Flat Washer,Stainless 18-8,7/16,NOT STATED,NOT STATED,Plain,SUCCESS,Jobber Drill Bit,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,3.0548410415649414,False
+L3173225,Flat Washer,NOT STATED,1,NOT STATED,SAE,Plain,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.806274652481079,False
+L3155447,Flap Disc,Ceramic,125 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.791712760925293,False
+L3051460,Hex Cap Screw,Steel,1/2-13,1/2 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.5-16,2 LG,Grade 2,NOT STATED,2.6920955181121826,False
+L3073726,Hex Flange Bolt,NOT STATED,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.814624309539795,False
+L3165976,Jobber Drill Bit,Cobalt,28/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Cobalt,28/64 in,X 2 LG,NOT STATED,TiN Coated,2.939260482788086,False
+L3002512,Threaded Rod,NOT STATED,M14x2.0,2000 mm,Class 10.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7871572971343994,False
+L3073317,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Safety Glasses,PC,amber,not specified,NOT STATED,NOT STATED,2.427595615386963,False
+L3006581,O-Ring,EPDM,-038,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,EPDM,90A,100/PK,NOT STATED,NOT STATED,2.67844557762146,False
+L3098658,Cable Tie,Nylon 6/6,300 mm,NOT STATED,NOT STATED,Natural,SUCCESS,Coupling,Nylon,300 MM,X 2 LG,NOT STATED,NOT STATED,2.644787311553955,False
+L3060069,Wire Connector,Nylon,Spade Terminal #8,NOT STATED,NOT STATED,Blue,SUCCESS,Coupling,Nylon,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.593230962753296,False
+L3212032,Hex Cap Screw,Steel,1/2-13,2 in,Grade 2,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.790911674499512,False
+L3075151,Hex Flange Bolt,Stainless 316,#10-24,1-1/2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,3.0514075756073,False
+L3209605,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Indoor/Outdoor,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.79882287979126,False
+L3046162,Worm Gear Hose Clamp,Zinc Plated Steel,21-38 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Zinc Steel,21-38 mm,X 2 LG,NOT STATED,Zinc Plated,2.866698980331421,False
+L3210683,Carriage Bolt,Steel,#10-24,1-1/4 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Carriage Bolt,Steel,X 1.25,NOT STATED,GR2,NOT STATED,2.7058703899383545,False
+L3164144,Flap Disc,Aluminum Oxide,5 in,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8002617359161377,False
+L3123742,Flap Disc,Ceramic,115 mm,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7909247875213623,False
+L3054402,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Indoor/Outdoor,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.0412437915802,False
+L3062602,Grinding Wheel,Zirconia,180 mm,3 mm,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8327174186706543,False
+L3114944,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.0361287593841557,False
+L3056794,Carriage Bolt,Steel,1/4-20,1-3/4 in,Grade 2,Black Oxide,SUCCESS,Carriage Bolt,Stainless 18-8,.25-20,"1-3/4"" LG",Grade 2,NOT STATED,3.123694896697998,False
+L3198015,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8263018131256104,False
+L3006424,Hex Cap Screw,NOT STATED,7/16-14,6 in,NOT STATED,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8276891708374023,False
+L3033369,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.875429391860962,False
+L3166158,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,4 mil,Purple,SUCCESS,Coupling,Nitrile,XL,4 mil,NOT STATED,NOT STATED,2.5431010723114014,False
+L3012692,Hex Nut,Steel,1/2-13,NOT STATED,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.817683696746826,False
+L3057101,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,NOT STATED,SUCCESS,Coupling,CS (Carbon Steel),3/8-16,X 2 LG,NOT STATED,NOT STATED,2.8202168941497803,False
+L3150951,Hex Flange Bolt,NOT STATED,M10x1.5,100 mm,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.836920976638794,False
+L3175085,Disposable Nitrile Gloves,Nitrile,2XL,NOT STATED,NOT STATED,Black,SUCCESS,Coupling,Nitrile,2XL,not specified,NOT STATED,BLACK,2.507272243499756,False
+L3018033,Nylon Insert Lock Nut,NOT STATED,1/4-20,NOT STATED,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8175439834594727,False
+L3202126,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8056986331939697,False
+L3212847,O-Ring,EPDM,-038,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,EPDM,-038,90A,NOT STATED,NOT STATED,2.617626428604126,False
+L3009565,Jobber Drill Bit,Cobalt,6.5 mm,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,2 in,NOT STATED,Black Oxide,2.7346315383911133,False
+L3042267,Wood Screw,NOT STATED,#10,1-1/4 in,Flat Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8155064582824707,False
+L3000827,Hex Flange Bolt,Steel,M12x1.75,100 mm,Class 10.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.884275436401367,False
+L3087438,Hex Flange Bolt,Steel,M20x2.5,60 mm,Class 8.8,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8460047245025635,False
+L3096141,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.817710399627685,False
+L3108589,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,4 mil,Purple,SUCCESS,Coupling,Nitrile,L,4 mil,Nitrile,Purple,2.4793248176574707,False
+L3059949,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Indoor/Outdoor,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.083139657974243,False
+L3221682,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,NOT STATED,SUCCESS,Coupling,Nylon,300 mm,120 lb,NOT STATED,NOT STATED,2.65651798248291,False
+L3074163,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,2.993932247161865,False
+L3052754,Hex Flange Bolt,NOT STATED,M12x1.75,60 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.815540313720703,False
+L3215227,Hex Flange Bolt,Alloy Steel,M16x2.0,12 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.773820400238037,False
+L3087736,Hex Flange Bolt,Steel,3/4-10,1-1/2 in,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.778691530227661,False
+L3136293,Hex Flange Bolt,Steel,M14x2.0,100 mm,NOT STATED,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7785837650299072,False
+L3041743,Hex Flange Bolt,Alloy Steel,M10x1.5,40 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.809885025024414,False
+L3192766,Hex Cap Screw,Alloy Steel,5/8-11,1-1/2 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.800849676132202,False
+L3044433,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Safety Glasses Anti-Fog PC Clear,PC Clear,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.760581016540528,False
+L3132267,Hex Flange Bolt,Steel,#10-24,1 in,Grade 5,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7764127254486084,False
+L3223414,Hex Flange Bolt,Steel,M12x1.75,50 mm,Class 10.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 8.8,Plain,2.7928707599639893,False
+L3043522,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Clear,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.732170820236206,False
+L3006365,Hex Flange Bolt,Alloy Steel,1-8,1 in,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.75470232963562,False
+L3075860,Flap Disc,Ceramic,4-1/2 in,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8089287281036377,False
+L3133799,Carriage Bolt,Steel,5/16-18,1/2 in,Grade 5,Zinc Plated,SUCCESS,Carriage Bolt,CS,.375-16,X 1/2in,GR 5,NOT STATED,2.8035621643066406,False
+L3158348,Wire Connector,Nylon,Ring Terminal 1/4 in,NOT STATED,12-10 AWG,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.814440965652466,False
+L3147974,Hex Cap Screw,Steel,#10-24,1/2 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.821929693222046,False
+L3019807,Threaded Rod,Alloy Steel,M14x2.0,NOT STATED,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8588643074035645,False
+L3175754,Socket Head Cap Screw,Stainless 18-8,M10x1.5,70 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8545165061950684,False
+L3166591,Hex Flange Bolt,NOT STATED,M16x2.0,80 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8339715003967285,False
+L3009678,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Indoor/Outdoor,SUCCESS,Safety Glasses,Not Stated,Indoor/Outdoor,Not Stated,Not Stated,Not Stated,2.7219343185424805,False
+L3133845,Hex Cap Screw,Alloy Steel,3/4-10,5 in,Grade 8,NOT STATED,SUCCESS,Hex Cap Screw,Alloy,"3/4 x 5""","X5""",GR 8,NOT STATED,2.7342453002929688,False
+L3012443,Hex Flange Bolt,Steel,M5x0.8,30 mm,Class 8.8,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.841059923171997,False
+L3028518,Square End Mill,Carbide,6 mm,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8410589694976807,False
+L3037688,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8551454544067383,False
+L3136379,Socket Head Cap Screw,Stainless 18-8,M20x2.5,60 mm,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8131299018859863,False
+L3093827,Hex Cap Screw,NOT STATED,M14x2.0,35 mm,NOT STATED,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7750017642974854,False
+L3140727,Threaded Rod,NOT STATED,1/4-20,36 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.7096104621887207,False
+L3109920,90 Degree Elbow,Brass,1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.6914522647857666,False
+L3175166,Carriage Bolt,Alloy Steel,1-8,6 in,Grade 8,NOT STATED,SUCCESS,Carriage Bolt,Alloy,"X6""",1-8 UNC,NOT STATED,NOT STATED,2.6384201049804688,False
+L3193941,Hex Flange Bolt,Stainless 18-8,1/2-13,3/4 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,Plain,2.738614797592163,False
+L3125400,Jobber Drill Bit,Carbide,8 mm,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8742947578430176,False
+L3107558,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8012163639068604,False
+L3065920,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.814336061477661,False
+L3164143,Socket Head Cap Screw,Alloy Steel,M10x1.5,100 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Black Iron,.75-10,1-1/4 in,NOT STATED,NOT STATED,2.850926160812378,False
+L3047845,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8217458724975586,False
+L3214500,Jobber Drill Bit,HSS,10 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.867363214492798,False
+L3133252,Square End Mill,HSS,3/4 in,NOT STATED,4 Flute,Uncoated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.815173625946045,False
+L3113396,Hex Flange Bolt,Stainless 18-8,7/16-14,1-1/4 in,18-8,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.438-14 x 1-1/4in,1-1/4 in,18-8,NOT STATED,3.4828968048095703,False
+L3169011,Hex Cap Screw,Stainless 18-8,M5x0.8,12 mm,A2,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,UNPLATED,2.906479597091675,False
+L3190302,Square End Mill,HSS,1/4 in,NOT STATED,4 Flute,Uncoated,SUCCESS,Jobber Drill Bit,HSS,.75-10,X 2 LG,Class 8.8,Bright,2.793672561645508,False
+L3209838,Hex Cap Screw,Steel,3/8-16,5 in,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,3/8-16,5 in,Grade 5,Plain,2.6349780559539795,True
+L3200982,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,NATURAL,300 MM,120 LB,NOT STATED,NOT STATED,2.76633620262146,False
+L3013085,O-Ring,Silicone,-009,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8740394115448,False
+L3199589,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,6 mil,NOT STATED,SUCCESS,Coupling,Nitrile,L 6 mil,not specified,NOT STATED,plain,2.5810842514038086,False
+L3040370,Flap Disc,NOT STATED,180 mm,NOT STATED,60 Grit,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.855164766311645,False
+L3033482,Socket Head Cap Screw,Stainless 316,5/8-11,NOT STATED,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,Bright,2.945755958557129,False
+L3068573,Hex Cap Screw,Steel,M10x1.5,16 mm,Class 8.8,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.804727554321289,False
+L3139097,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Indoor/Outdoor,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8230197429656982,False
+L3147750,Hex Flange Bolt,Alloy Steel,M24x3.0,25 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8365392684936523,False
+L3100798,Hex Flange Bolt,NOT STATED,M24x3.0,25 mm,A4,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.812150716781616,False
+L3061084,Hex Cap Screw,Alloy Steel,5/16-18,3-1/2 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.312-18,X 3.5,GR 8,UNPLATED,3.0491626262664795,False
+L3041163,Jobber Drill Bit,Carbide,12 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.878476858139038,False
+L3125564,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,150 PSI,NOT STATED,3.107086658477783,False
+L3147794,Grinding Wheel,Zirconia,125 mm,1/4 in,NOT STATED,Type 27,SUCCESS,Grinding Disc,Zirconia,".25"" LG",125 MM,TYPE 27,NOT STATED,2.82065224647522,False
+L3050173,Square End Mill,HSS,3/4 in,NOT STATED,2 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.810854196548462,False
+L3014321,Hex Flange Bolt,Alloy Steel,M8x1.25,16 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.78903865814209,False
+L3015991,Hex Cap Screw,NOT STATED,5/16-18,2-1/2 in,NOT STATED,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.795954465866089,False
+L3116124,Hex Cap Screw,Alloy Steel,M5x0.8,60 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.817276954650879,False
+L3069875,O-Ring,EPDM,-028,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,EPDM,.028,100 mm,NOT STATED,NOT STATED,2.6682281494140625,False
+L3038902,Hex Flange Bolt,NOT STATED,3/8-16,1-1/4 in,Grade 2,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.850067138671875,False
+L3125143,Coupling,Black Iron,1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Coupling,Black Iron,150 PSI,NOT STATED,NOT STATED,NOT STATED,2.6423897743225098,False
+L3221701,JIC 90 Degree Elbow Adapter,Steel,-6 JIC x 1/2 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8505334854125977,False
+L3125413,Wire Connector,Nylon,Ring Terminal 1/4 in,NOT STATED,22-18 AWG,Red,SUCCESS,Coupling,Nylon,22-18 AWG,NOT STATED,NOT STATED,RED,2.7475993633270264,False
+L3175845,Hex Cap Screw,NOT STATED,3/8-16,NOT STATED,Grade 5,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,GR 5,NOT STATED,2.7114834785461426,False
+L3089205,Cable Tie,Nylon 6/6,8 in,NOT STATED,18 lb,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8864946365356445,False
+L3179349,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Indoor/Outdoor,SUCCESS,Safety Glasses Anti-Fog/Anti-Scratch Indoor/Outdoor PC,PC,,,,NOT STATED,3.008824110031128,False
+L3154430,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8482487201690674,False
+L3068943,Disposable Nitrile Gloves,Nitrile,2XL,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Nitrile,2XL,not specified,NOT STATED,plain,2.4814419746398926,False
+L3132740,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,12-10 AWG,Yellow,SUCCESS,Coupling,Yellow Nylon,12-10 AWG,X 2 LG,NOT STATED,NOT STATED,2.834603309631348,False
+L3192934,Flap Disc,Aluminum Oxide,4-1/2 in,NOT STATED,120 Grit,Type 29,SUCCESS,FlapDisc,AlumOxide,4-1/2 in,120 grit,Type 29,NOT STATED,3.0389962196350098,False
+L3009577,Carriage Bolt,NOT STATED,1/4-20,2 in,Grade 2,Zinc Plated,SUCCESS,Carriage Bolt,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8702571392059326,False
+L3178011,Square End Mill,NOT STATED,1/4 in,NOT STATED,2 Flute,TiAlN Coated,SUCCESS,End Mill,Not Stated,1/4 in,X 2 LG,NOT STATED,NOT STATED,2.7127277851104736,False
+L3172233,Jobber Drill Bit,Carbide,6.5 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Solid Carb,6.5 MM,X 2 LG,NOT STATED,NOT STATED,2.847012996673584,False
+L3009954,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,4 mil,NOT STATED,SUCCESS,Coupling,Nitrile,XL 4 mil,Not stated,NOT STATED,NOT STATED,2.6554670333862305,False
+L3084384,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,NOT STATED,Yellow,SUCCESS,Heat shrink splice,nylon,yellow,not specified,not specified,not specified,2.470297336578369,False
+L3175167,Wire Connector,NOT STATED,Ring Terminal 1/4 in,NOT STATED,16-14 AWG,Blue,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8149876594543457,False
+L3160969,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,NOT STATED,SUCCESS,Coupling,Nitrile,6 mil,X 2 LG,NOT STATED,NOT STATED,2.70639967918396,False
+L3012706,Carriage Bolt,NOT STATED,1/4-20,1-3/4 in,Grade 2,NOT STATED,SUCCESS,Carriage Bolt,Steel,.75-10,X 1.75,Grade 2,NOT STATED,2.888826608657837,False
+L3037792,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Flap Disc,Aluminum Oxide,115 mm,60 Grit,Type 29,NOT STATED,2.902218103408813,False
+L3138102,Socket Head Cap Screw,NOT STATED,M10x1.5,70 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8475170135498047,False
+L3055913,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8365237712860107,False
+L3050268,Carriage Bolt,Steel,5/16-18,4 in,Grade 2,Black Oxide,SUCCESS,Carriage Bolt,Steel,.375-16,4 in LG,Grade 5,NOT STATED,2.749823093414306,False
+L3167847,Jobber Drill Bit,Carbide,8/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.822675466537476,False
+L3119818,Hex Flange Bolt,NOT STATED,M12x1.75,60 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.841285228729248,False
+L3205045,Flap Disc,Aluminum Oxide,125 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8369624614715576,False
+L3202112,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,Blue,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.767852544784546,False
+L3112320,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.7857789993286133,False
+L3045196,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Smoke,SUCCESS,Safety Glasses,Clear Frame,12/Bx,,NOT STATED,Anti-Fog,2.634600877761841,False
+L3011087,Hex Cap Screw,Stainless 316,M16x2.0,50 mm,A4,Plain,SUCCESS,Hex Cap Screw,Stainless 316,M16x2.0 x 50 mm,50 mm,Class 8.8,Plain,3.16605281829834,False
+L3082466,Hex Cap Screw,Steel,1/4-20,1-1/4 in,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.853839874267578,False
+L3177580,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8402352333068848,False
+L3150808,Hex Cap Screw,NOT STATED,M10x1.5,20 mm,Class 8.8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.812267780303955,False
+L3161149,JIC Straight Adapter,NOT STATED,-6 JIC x 1/4 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.837633848190308,False
+L3200904,Flat Washer,Steel,M12,NOT STATED,DIN 125,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.794584989547729,False
+L3097429,Self-Drilling Screw,Steel,#8,2 in,Flat Head Phillips,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.884294271469116,False
+L3074912,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.797628879547119,False
+L3104582,Cable Tie,Nylon 6/6,100 mm,NOT STATED,50 lb,Natural,SUCCESS,Coupling,Nylon,NAURAL,100 MM,NOT STATED,NOT STATED,2.623568296432495,False
+L3165933,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.859743595123291,False
+L3118120,JIC 90 Degree Elbow Adapter,NOT STATED,-12 JIC x 3/8 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Coupling,Stainless 18-8,3/8-16,X 2 LG,GR 8,NOT STATED,2.965798139572144,False
+L3156340,Hex Flange Bolt,NOT STATED,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.842977285385132,False
+L3074878,Cable Tie,Nylon 6/6,6 in,NOT STATED,40 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.853481769561768,False
+L3032958,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8755691051483154,False
+L3034926,Flap Disc,Ceramic,5 in,NOT STATED,120 Grit,NOT STATED,SUCCESS,Coupling,CS (Carbon Steel),1/2-20,"5""",GR 5,NOT STATED,2.750498056411743,False
+L3151954,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Gr8 Steel,3/4-10 x 1-1/4in,1-1/4 in,NOT STATED,Zinc Plated,3.2727270126342773,False
+L3044569,Hex Flange Bolt,NOT STATED,M10x1.5,12 mm,Class 8.8,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8294565677642822,False
+L3176499,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8094351291656494,False
+L3121628,Hex Cap Screw,Alloy Steel,M20x2.5,60 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.7790160179138184,False
+L3066943,O-Ring,Silicone,-030,NOT STATED,90A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.813528537750244,False
+L3043656,Socket Head Cap Screw,Alloy Steel,M24x3.0,50 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8705172538757324,False
+L3117139,Hex Flange Bolt,Steel,M14x2.0,100 mm,Class 10.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.840125560760498,False
+L3087834,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8990395069122314,False
+L3075866,Socket Head Cap Screw,Stainless 18-8,M10x1.5,70 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.89089035987854,False
+L3078841,Split Lock Washer,Stainless 316,M8,NOT STATED,A4,Plain,SUCCESS,Hex Cap Screw,Stainless 316,.75-10,X 2 .75,Class 8.8,Plain,3.0274147987365723,False
+L3038866,Hex Flange Bolt,Steel,7/16-14,3-1/2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.809837818145752,False
+L3204044,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1 in,Grade 8,Bright,2.8405330181121826,False
+L3214629,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.907056331634521,False
+L3198838,90 Degree Elbow,Brass,1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.375-16,X 2 LG,GR 8,NOT STATED,2.965015649795532,False
+L3139531,Hex Cap Screw,NOT STATED,5/8-11,6 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7485427856445312,False
+L3034408,Hex Cap Screw,NOT STATED,1/2-13,1-1/4 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.5-13,"X1-1/4""",GR5,NOT STATED,2.729411363601685,False
+L3194004,Worm Gear Hose Clamp,Stainless 304,21-38 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Worm Clamp,304SS,21-38 mm,X 2 LG,NOT STATED,NOT STATED,2.883848190307617,False
+L3006038,Flap Disc,Aluminum Oxide,7 in,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.814253807067871,False
+L3174272,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,4 mil,Purple,SUCCESS,Coupling,Nitrile,L,4 mil,purple,NOT STATED,2.461364507675171,False
+L3123622,90 Degree Elbow,Stainless 316,2 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.9574179649353027,False
+L3199329,Socket Head Cap Screw,NOT STATED,1/2-13,NOT STATED,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,X 2 LG,GR 8,UNPLATED,3.057817220687866,False
+L3198631,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.703776597976685,False
+L3020697,Jobber Drill Bit,Carbide,22/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,CS,.75-10,X 2 LG,GR 8,Bright,2.6789538860321045,False
+L3134510,Carriage Bolt,NOT STATED,5/8-11,3-1/2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Carriage Bolt,Galvanized steel,"X 3-1/2, 5/8-11 UNC",5/8-11 UNC,GR 8,NOT STATED,3.330972671508789,False
+L3090210,Jobber Drill Bit,Cobalt,4/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Cobalt,.375-16,X 2 LG,GR 5,NOT STATED,2.848355293273926,False
+L3043576,Carriage Bolt,Steel,3/4-10,5 in,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Steel,3/4-10,5 in,Grade 8,Black Oxide,2.67353630065918,True
+L3102772,Hex Flange Bolt,Steel,M8x1.25,16 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8531932830810547,False
+L3215672,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Safety Glasses,PC,amber,not specified,NOT STATED,NOT STATED,2.447067975997925,False
+L3104002,Sheet Metal Screw,NOT STATED,#10,1-1/4 in,Pan Head Phillips,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.788397789001465,False
+L3029996,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.854052782058716,False
+L3029104,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Indoor/Outdoor,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.79809045791626,False
+L3092992,Socket Head Cap Screw,Stainless 18-8,1/2-13,2 in,18-8,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,18-8,NOT STATED,2.9577417373657227,False
+L3008231,Hex Flange Bolt,NOT STATED,5/8-11,2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.625-11 x 2,X 2 LG,G8,NOT STATED,2.8262534141540527,False
+L3015875,Hex Nipple,Stainless 316,1/4 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,3.0098094940185547,False
+L3175588,Jobber Drill Bit,HSS,24/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8539750576019287,False
+L3157931,Hex Flange Bolt,Steel,1/4-20,1-1/4 in,Grade 5,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.807996988296509,False
+L3076339,O-Ring,NOT STATED,-032,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,70A,NOT STATED,NOT STATED,NOT STATED,2.8054451942443848,False
+L3095845,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Safety Glasses Anti-Scratch PC Amber Box 12,PC (Polycarbonate),12,Not Stated,Not Stated,Not Stated,3.0408010482788086,False
+L3176293,Hex Flange Bolt,NOT STATED,M14x2.0,NOT STATED,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.805947542190552,False
+L3001383,Hex Cap Screw,Steel,1/4-20,1/2 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 2,NOT STATED,2.730762004852295,False
+L3062030,Wire Connector,Nylon,Butt Splice,NOT STATED,22-18 AWG,Red,SUCCESS,Coupling,Nylon,22-18 AWG,BOX 100,NOT STATED,NOT STATED,2.905022621154785,False
+L3061850,Hex Cap Screw,Stainless 18-8,M8x1.25,35 mm,A2,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,Class 8.8,Bright,2.9086265563964844,False
+L3046160,Hex Flange Bolt,Steel,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8265862464904785,False
+L3104296,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,22-18 AWG,Red,SUCCESS,Heat Shrink Butt Splice,Nylon,22-18 AWG,X 2 LG,NOT STATED,Red,2.975739002227783,False
+L3052574,Hex Flange Bolt,Steel,3/4-10,1-3/4 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 8,NOT STATED,2.8381850719451904,False
+L3179136,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8565263748168945,False
+L3067605,O-Ring,Viton,-029,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Viton,90A Durometer,100/Pk,NOT STATED,NOT STATED,2.7908294200897217,False
+L3111628,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8450441360473637,False
+L3197094,Carriage Bolt,Stainless 18-8,1/2-13,3 in,18-8,NOT STATED,SUCCESS,Carriage Bolt,Stainless 18-8,.5-13,"3""",Class 8.8,NOT STATED,2.8517520427703857,False
+L3148790,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.827650785446167,False
+L3035408,Carriage Bolt,NOT STATED,1/2-13,1 in,NOT STATED,Black Oxide,SUCCESS,Carriage Bolt,Stainless 18-8,X 1in,NOT STATED,NOT STATED,NOT STATED,2.9448068141937256,False
+L3122160,Hex Cap Screw,NOT STATED,5/16-18,2-1/2 in,Grade 5,Black Oxide,SUCCESS,Hex Cap Screw,Black Iron,.75-10,5 in,GR 5,NOT STATED,2.708064317703247,False
+L3137442,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,300 mm,NOT STATED,NOT STATED,NOT STATED,2.669739961624145,False
+L3018603,Hex Flange Bolt,Alloy Steel,M12x1.75,25 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,150 PSI,NOT STATED,3.108074188232422,False
+L3178038,O-Ring,NOT STATED,-006,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.090750217437744,False
+L3062021,Hex Cap Screw,Stainless 18-8,M5x0.8,12 mm,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.839451313018799,False
+L3186725,Hex Cap Screw,NOT STATED,1/4-20,1 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.808518886566162,False
+L3018931,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8780272006988525,False
+L3224359,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7859857082366943,False
+L3023319,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Amber,SUCCESS,Safety Glasses,PC Amber,,,,NOT STATED,2.4876163005828857,False
+L3054061,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,4 mil,Purple,SUCCESS,Coupling,Nitrile,4 MIL,X 2 LG,NOT STATED,Purple,2.5857739448547363,False
+L3143335,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.869339227676392,False
+L3122700,Cable Tie,Nylon 6/6,300 mm,NOT STATED,50 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8743624687194824,False
+L3209498,Cable Tie,Nylon 6/6,100 mm,NOT STATED,40 lb,Black,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8198745250701904,False
+L3043360,Grinding Wheel,Zirconia,4-1/2 in,3 mm,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.850001096725464,False
+L3035483,Cable Tie,Nylon 6/6,14 in,NOT STATED,18 lb,Black,SUCCESS,Coupling,Nylon,"14""",18 lb,NOT STATED,Black,2.4734833240509038,False
+L3056297,Flap Disc,Ceramic,7 in,NOT STATED,40 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.855525016784668,False
+L3080572,Socket Head Cap Screw,Stainless 18-8,M10x1.5,70 mm,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.862015962600708,False
+L3055681,Threaded Rod,Alloy Steel,M10x1.5,2000 mm,Class 12.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.85357403755188,False
+L3154269,Carriage Bolt,Steel,5/8-11,1-3/4 in,Grade 2,Plain,SUCCESS,Carriage Bolt,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8491551876068115,False
+L3109094,Hex Cap Screw,NOT STATED,M24x3.0,70 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.824770212173462,False
+L3049231,JIC Straight Adapter,Stainless 316,-4 JIC x 1 NPT,NOT STATED,JIC 37,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,X 2 LG,GR 8,UNPLATED,3.0455427169799805,False
+L3182267,Hex Flange Bolt,Alloy Steel,M16x2.0,12 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.826702833175659,False
+L3000684,Hex Flange Bolt,NOT STATED,5/8-11,1/2 in,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.625-11,"5""",Grade 5,NOT STATED,2.6534957885742188,False
+L3193827,Square End Mill,Carbide,8 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,End Mill,Solid Carb,.8mm,X 2 LG,NOT STATED,NOT STATED,2.6020092964172363,False
+L3193355,Wire Connector,Nylon,Spade Terminal #8,NOT STATED,12-10 AWG,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8352205753326416,False
+L3164373,Hex Flange Bolt,NOT STATED,5/16-18,1-1/4 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.848231554031372,False
+L3126132,Hex Cap Screw,Alloy Steel,M8x1.25,12 mm,Class 12.9,NOT STATED,SUCCESS,Hex Cap Screw,Alloy,M8-1.25 X12mm,12.9mm,NOT STATED,NOT STATED,3.0819685459136963,False
+L3194458,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.894554853439331,False
+L3218115,Hex Flange Bolt,Steel,1-8,1 in,Grade 5,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8677306175231934,False
+L3098133,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,4 mil,Blue,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8084683418273926,False
+L3194105,Jobber Drill Bit,Cobalt,32/64 in,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.881953239440918,False
+L3208296,Disposable Nitrile Gloves,NOT STATED,M,NOT STATED,8 mil,Blue,SUCCESS,Coupling,Nitrile,M blue 8 mil,not specified,NOT STATED,NOT STATED,2.7399048805236816,False
+L3115648,Hex Flange Bolt,NOT STATED,M14x2.0,100 mm,Class 10.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.810182571411133,False
+L3172106,Hex Cap Screw,NOT STATED,M5x0.8,50 mm,NOT STATED,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.824423551559448,False
+L3215043,Carriage Bolt,Stainless 18-8,5/16-18,6 in,18-8,Plain,SUCCESS,Carriage Bolt,Stainless 18-8,5/16-18,X 6in,18-8,UNPLATED,3.1180598735809326,False
+L3101783,Flap Disc,Ceramic,4-1/2 in,NOT STATED,120 Grit,Type 29,SUCCESS,Coupling,Ceramic,4-1/2 in,120 gr,NOT STATED,NOT STATED,2.812105417251587,False
+L3070550,Hex Flange Bolt,NOT STATED,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7819864749908447,False
+L3084902,Hex Flange Bolt,Alloy Steel,1/4-20,1-1/4 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,2 in,Class 8.8,Bright,2.919008016586304,False
+L3179833,Wire Connector,NOT STATED,Heat Shrink Butt Splice,NOT STATED,12-10 AWG,NOT STATED,SUCCESS,Heat shrink splice,Not stated,12-10 AWG,X 2 LG,NOT STATED,NOT STATED,2.8748719692230225,False
+L3148085,Carriage Bolt,Steel,1-8,NOT STATED,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,2.993628740310669,False
+L3181864,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.831289052963257,False
+L3048122,Hex Flange Bolt,NOT STATED,1/2-13,6 in,18-8,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,2 in,18-8,Plain,2.9289140701293945,False
+L3223308,Cable Tie,Nylon 6/6,100 mm,NOT STATED,NOT STATED,Black,SUCCESS,Coupling,Black Iron,100 MM,NOT STATED,NOT STATED,NOT STATED,2.646137952804565,False
+L3040282,Jobber Drill Bit,Carbide,28/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,2 in,NOT STATED,NOT STATED,2.74798321723938,False
+L3161570,Hex Flange Bolt,Alloy Steel,3/4-10,2-1/2 in,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.7008097171783447,False
+L3086961,Socket Head Cap Screw,NOT STATED,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,150 PSI,Plain,2.8612639904022217,False
+L3125682,Flap Disc,Zirconia,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.832376718521118,False
+L3160061,Hex Flange Bolt,Steel,M8x1.25,20 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.823238611221313,False
+L3090102,Jobber Drill Bit,Carbide,28/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.375-16,2 in,NOT STATED,NOT STATED,2.819017171859741,False
+L3151120,Hex Nut,Alloy Steel,1-8,NOT STATED,Grade 8,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,3.085076332092285,False
+L3142792,90 Degree Elbow,Stainless 316,2 in NPT,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,Grade 8,Bright,2.8127236366271973,False
+L3130041,Hex Flange Bolt,Steel,3/8-16,2 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.7301199436187744,False
+L3163752,Hex Cap Screw,NOT STATED,1-8,1-1/4 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.9038963317871094,False
+L3031518,Hex Flange Bolt,Steel,M24x3.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 8.8,Bright,2.8491711616516118,False
+L3156141,Tee,Stainless 316,1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Pipe Tee,Stainless 18-8,"1/2"" NPT",FOR MAINT DEPT,NOT STATED,NOT STATED,3.025724172592163,False
+L3185970,Carriage Bolt,NOT STATED,3/4-10,4 in,Grade 5,Zinc Plated,SUCCESS,Carriage Bolt,Blk Iron,3/4-10,5 in,GR 5,NOT STATED,2.8029627799987797,False
+L3063221,Hex Cap Screw,Alloy Steel,M10x1.5,30 mm,Class 12.9,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,Class 8.8,Bright,2.9361908435821533,False
+L3114898,Square End Mill,HSS,1/2 in,NOT STATED,4 Flute,NOT STATED,SUCCESS,End Mill,Stainless 18-8,.375-16,X 2 LG,NOT STATED,NOT STATED,2.9941813945770264,False
+L3109636,Hex Flange Bolt,NOT STATED,M12x1.75,60 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8408279418945312,False
+L3076934,Nylon Insert Lock Nut,NOT STATED,7/16-14,NOT STATED,Grade 5,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.899378776550293,False
+L3204300,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.087191104888916,False
+L3031721,Hex Flange Bolt,Steel,M6x1.0,20 mm,Class 8.8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.841480493545532,False
+L3122863,Tee,Brass,1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Coupling,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.860872745513916,False
+L3011896,Socket Head Cap Screw,Alloy Steel,M5x0.8,40 mm,NOT STATED,Black Oxide,SUCCESS,Hex Cap Screw,Alloy,M5 x 40mm,40 mm,BLK OX,NOT STATED,2.8544719219207764,False
+L3074941,Jobber Drill Bit,Cobalt,22/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Cobalt,22/64 in,X 2 LG,CS,NOT STATED,2.83931303024292,False
+L3196708,Hex Cap Screw,Alloy Steel,1/2-13,1 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.833853244781494,False
+L3115960,Cable Tie,Nylon 6/6,100 mm,NOT STATED,18 lb,Natural,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.877800464630127,False
+L3088180,Hex Cap Screw,Steel,1-8,1-1/4 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8425095081329346,False
+L3213224,O-Ring,EPDM,-023,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,EPDM,023 70A,X 2 LG,NOT STATED,NOT STATED,2.809007167816162,False
+L3027823,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.84834098815918,False
+L3014486,Nylon Insert Lock Nut,Alloy Steel,3/8-16,NOT STATED,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,X 2 LG,GR 8,NOT STATED,3.0259289741516118,False
+L3177069,Hex Flange Bolt,Steel,5/16-18,5 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,5 in,Grade 5,Yellow Zinc,2.638267517089844,False
+L3048953,Hex Flange Bolt,Steel,#10-24,1-3/4 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8309149742126465,False
+L3019857,Cable Tie,Nylon 6/6,300 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.844919443130493,False
+L3084742,Threaded Rod,NOT STATED,3/4-10,36 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8394253253936768,False
+L3079936,JIC 90 Degree Elbow Adapter,NOT STATED,-10 JIC x 1 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.83512806892395,False
+L3041099,Hex Flange Bolt,NOT STATED,M24x3.0,16 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.849346399307251,False
+L3161422,JIC 90 Degree Elbow Adapter,NOT STATED,-8 JIC x 1 NPT,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7964529991149902,False
+L3076268,Grinding Wheel,NOT STATED,4-1/2 in,3 mm,NOT STATED,Type 27,SUCCESS,Grinding Disc,Not Stated,"4-1/2"" x 3",X 2 LG,Type 27,NOT STATED,3.0442614555358887,False
+L3022710,JIC Straight Adapter,NOT STATED,-12 JIC x 1/2 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.857707500457764,False
+L3115145,Hex Cap Screw,Alloy Steel,M10x1.5,NOT STATED,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,Bright,3.035186052322388,False
+L3072197,Hex Flange Bolt,Alloy Steel,1-8,1-1/4 in,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8266069889068604,False
+L3019590,Wire Connector,Nylon,Spade Terminal #8,NOT STATED,12-10 AWG,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8017032146453857,False
+L3000987,Hex Cap Screw,Stainless 316,3/8-16,3 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,"X3""",Class 8.8,Unplated,3.069976568222046,False
+L3138309,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.836759567260742,False
+L3164726,Hex Flange Bolt,Alloy Steel,M16x2.0,12 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8714094161987305,False
+L3095450,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8448376655578613,False
+L3163402,Carriage Bolt,NOT STATED,5/16-18,1-1/2 in,Grade 5,Plain,SUCCESS,Carriage Bolt,Blk Iron,.75-10,X 2 LG,GR 5,NOT STATED,2.85806941986084,False
+L3018709,Cable Tie,Nylon 6/6,14 in,NOT STATED,18 lb,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.809964895248413,False
+L3108659,Carriage Bolt,Steel,1/4-20,1-3/4 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Carriage Bolt,Steel,1/4-20 x 1-3/4,X 2 LG,Gr2,CS,2.9361014366149902,False
+L3096067,90 Degree Elbow,Stainless 316,1-1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,3.0206761360168457,False
+L3198409,Tee,Brass,1-1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Coupling,Brass,1-1/2 IN NPT,X 2 LG,NOT STATED,NOT STATED,2.870187997817993,False
+L3099526,Hex Nipple,Stainless 316,1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,150 PSI,NOT STATED,2.940239429473877,False
+L3077252,O-Ring,EPDM,-030,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,EPDM,030,100,NOT STATED,NOT STATED,2.655857801437378,False
+L3078095,Square End Mill,HSS,6 mm,NOT STATED,4 Flute,Uncoated,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.9322609901428223,False
+L3015523,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Smoke,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.877446413040161,False
+L3060851,Carriage Bolt,Steel,5/16-18,6 in,Grade 8,Zinc Plated,SUCCESS,Carriage Bolt,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,2.9758965969085693,False
+L3035713,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8498220443725586,False
+L3149426,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,Plain,2.7567806243896484,False
+L3150985,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,8 mil,Black,SUCCESS,Coupling,Nitrile,8 MIL,X 2 LG,NOT STATED,NOT STATED,2.6256256103515625,False
+L3096056,Hex Cap Screw,Steel,1-8,1-1/2 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8030738830566406,False
+L3026464,Cable Tie,Nylon 6/6,14 in,NOT STATED,18 lb,Black,SUCCESS,Coupling,Black Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.789657592773437,False
+L3213706,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8155832290649414,False
+L3082389,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Blk Iron,.375-16,X 2 LG,150 PSI,NOT STATED,2.904397487640381,False
+L3135141,Carriage Bolt,Steel,1-8,1-1/4 in,Grade 5,NOT STATED,SUCCESS,Carriage Bolt,Blk Iron,.375-16,X 1-1/4 LG,GR 5,NOT STATED,3.069394588470459,False
+L3022460,Square End Mill,Carbide,3/8 in,NOT STATED,NOT STATED,TiAlN Coated,SUCCESS,Hex Cap Screw,Carbon Steel,3/8-16,2 in,NOT STATED,NOT STATED,2.690789222717285,False
+L3117195,Carriage Bolt,NOT STATED,5/16-18,1/2 in,Grade 2,Yellow Zinc,SUCCESS,Carriage Bolt,Yellow Zinc,.312-18 X .5 G2 YZ,25mm,NOT STATED,NOT STATED,3.0385420322418213,False
+L3147031,Cable Tie,Nylon 6/6,4 in,NOT STATED,120 lb,Black,SUCCESS,Coupling,Black Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.766678810119629,False
+L3077006,Carriage Bolt,Steel,#10-24,2 in,Grade 5,Black Oxide,SUCCESS,Carriage Bolt,Blk Iron,2 in NPT,X 2 LG,GR 5,NOT STATED,2.8171255588531494,False
+L3151095,Hex Cap Screw,Alloy Steel,M10x1.5,30 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,Class 8.8,Black Oxide,2.9564049243927,False
+L3191601,Threaded Rod,Alloy Steel,M16x2.0,1000 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.828809976577759,False
+L3177726,Hex Flange Bolt,Steel,M14x2.0,60 mm,NOT STATED,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8507800102233887,False
+L3029999,O-Ring,EPDM,-016,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,EPDM,70A Durometer,100/Pk,NOT STATED,NOT STATED,2.7616302967071533,False
+L3115341,Flap Disc,Ceramic,115 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8369531631469727,False
+L3126564,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.810016870498657,False
+L3016681,Hex Cap Screw,NOT STATED,3/8-16,1/2 in,Grade 2,Plain,SUCCESS,Hex Cap Screw,Steel,.375-16,X 1/2,GR 5,NOT STATED,2.8424880504608154,False
+L3215249,Square End Mill,Carbide,1/4 in,NOT STATED,2 Flute,TiAlN Coated,SUCCESS,Endmill,Carbide,1/4 in,2 flutes,NOT STATED,NOT STATED,2.7299604415893555,False
+L3213378,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.83620023727417,False
+L3037954,Hex Flange Bolt,NOT STATED,M20x2.5,80 mm,Class 10.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8805551528930664,False
+L3035477,O-Ring,Buna-N,-038,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Buna,90A,BOX 100,NOT STATED,NOT STATED,2.706989288330078,False
+L3053160,Carriage Bolt,NOT STATED,5/8-11,3-1/2 in,Grade 5,Zinc Plated,SUCCESS,Carriage Bolt,ZN,5/8NC,"3.5"" LG",GR 5,Zinc Plated,2.828362941741944,False
+L3013861,Carriage Bolt,Steel,7/16-14,2 in,NOT STATED,Plain,SUCCESS,Carriage Bolt,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.82079553604126,False
+L3087589,Jobber Drill Bit,Carbide,20/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,CS (Carbon Steel),.75-10,X 2 LG,GR 8,Bright,2.871161699295044,False
+L3017402,O-Ring,Viton,-029,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Viton,029 90A,X 2 LG,NOT STATED,NOT STATED,2.800666332244873,False
+L3111466,O-Ring,EPDM,-016,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,EPDM,90A,NOT STATED,NOT STATED,NOT STATED,2.589679718017578,False
+L3020628,Hex Flange Bolt,Alloy Steel,M14x2.0,16 mm,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.839894771575928,False
+L3143323,Threaded Rod,NOT STATED,1-8,72 in,Grade 2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.815908432006836,False
+L3108569,Hex Flange Bolt,Alloy Steel,5/8-11,3-1/2 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.830425500869751,False
+L3154051,Socket Head Cap Screw,Stainless 316,M14x2.0,12 mm,A4,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,PLAIN,2.903273820877075,False
+L3131018,90 Degree Elbow,Brass,1-1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.851071834564209,False
+L3099230,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7946648597717285,False
+L3220536,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Smoke,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.848881959915161,False
+L3191605,Hex Cap Screw,NOT STATED,M20x2.5,25 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.843846082687378,False
+L3091876,Carriage Bolt,NOT STATED,#10-24,4 in,Grade 5,Yellow Zinc,SUCCESS,Carriage Bolt,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,2.980075597763061,False
+L3032690,Carriage Bolt,NOT STATED,7/16-14,1-1/2 in,Grade 2,NOT STATED,SUCCESS,Carriage Bolt,Blk Iron,7/16-14 x 1-1/2in,X 2 LG,GR2,NOT STATED,3.1569364070892334,False
+L3004606,Wire Connector,NOT STATED,Ring Terminal 1/4 in,NOT STATED,16-14 AWG,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8330819606781006,False
+L3043842,Disposable Nitrile Gloves,NOT STATED,L,NOT STATED,6 mil,Purple,SUCCESS,Coupling,Nitrile,L,6 MIL,NOT STATED,PURPLE,2.558779001235962,False
+L3017800,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,NOT STATED,SUCCESS,End Mill,Solid Carb,3/8 in,X 2 LG,NOT STATED,NOT STATED,2.7106077671051025,False
+L3000439,Cable Tie,NOT STATED,14 in,NOT STATED,40 lb,NOT STATED,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.005544424057007,False
+L3160227,Jobber Drill Bit,Cobalt,8/64 in,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Cobalt,.75-10,X 2 LG,NOT STATED,Bright,2.728395938873291,False
+L3056499,Coupling,Stainless 316,3/8 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Coupler,Stainless 18-8,.375-16,X 2 LG,150 PSI,NOT STATED,2.998584747314453,False
+L3117103,Hex Nipple,Brass,3/8 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,150 PSI,NOT STATED,2.724710464477539,False
+L3208075,Jobber Drill Bit,Carbide,10 mm,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8659181594848637,False
+L3065275,Hex Flange Bolt,Steel,#10-24,3-1/2 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.843881607055664,False
+L3153674,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Black,SUCCESS,Coupling,Nylon,300 mm,120 lb,NOT STATED,BLACK,2.6055450439453125,False
+L3206761,Square End Mill,HSS,3/4 in,NOT STATED,4 Flute,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.785235643386841,False
+L3145829,Wood Screw,Steel,#12,1 in,Pan Head Phillips,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8106400966644287,False
+L3021521,Hex Cap Screw,NOT STATED,1/2-13,4 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8458993434906006,False
+L3211071,Hex Cap Screw,Stainless 18-8,M12x1.75,60 mm,A2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8018922805786133,False
+L3131749,Wire Connector,Nylon,Spade Terminal #8,NOT STATED,16-14 AWG,Blue,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8128104209899902,False
+L3152304,Hex Cap Screw,Alloy Steel,M10x1.5,30 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.842102527618408,False
+L3102124,Jobber Drill Bit,Cobalt,4/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.866900682449341,False
+L3197475,Socket Head Cap Screw,Stainless 316,7/16-14,1/2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,2 in,Class 8.8,Plain,2.9440581798553467,False
+L3022991,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.625-11,X 2 LG,Class 8.8,NOT STATED,3.059657335281372,False
+L3170127,Nylon Insert Lock Nut,Steel,5/16-18,NOT STATED,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.86610746383667,False
+L3196363,Hex Cap Screw,Alloy Steel,3/4-10,5 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,3/4-10,1-1/4 in,Grade 8,NOT STATED,3.1073789596557617,False
+L3119380,Hex Cap Screw,Steel,3/4-10,3 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.375-16,1-1/4 in,Grade 5,NOT STATED,2.853823184967041,False
+L3206478,Carriage Bolt,NOT STATED,7/16-14,1-1/2 in,Grade 2,Black Oxide,SUCCESS,Carriage Bolt,Black Iron,7/16-14,"1.5"" LG",Grade 2,BLK,2.9018733501434326,False
+L3006189,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.881392240524292,False
+L3011324,Hex Flange Bolt,NOT STATED,1-8,6 in,Grade 2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.856510877609253,False
+L3172000,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Indoor/Outdoor,SUCCESS,Safety Glasses Anti-Fog PC,PC,,,,NOT STATED,2.640850067138672,False
+L3054414,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.864342451095581,False
+L3081612,Hex Cap Screw,NOT STATED,5/8-11,3 in,Grade 5,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.825201988220215,False
+L3054677,Wire Connector,Nylon,Butt Splice,NOT STATED,22-18 AWG,Blue,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8199691772460938,False
+L3092335,Threaded Rod,Steel,1/4-20,36 in,Grade 2,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.849230527877808,False
+L3010738,Carriage Bolt,Steel,#10-24,1-1/2 in,Grade 2,Zinc Plated,SUCCESS,Carriage Bolt,Steel,10-24 x 1-1/2 in,1-1/2 in,Grade 2,Zinc Plated,3.197103977203369,False
+L3094457,Hex Flange Bolt,Steel,M6x1.0,25 mm,Class 8.8,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8286571502685547,False
+L3105430,Carriage Bolt,NOT STATED,5/16-18,3/4 in,Grade 2,Yellow Zinc,SUCCESS,Carriage Bolt,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.848599433898926,False
+L3115770,Hex Flange Bolt,NOT STATED,5/8-11,1/2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.816171646118164,False
+L3185155,Carriage Bolt,NOT STATED,5/16-18,3/4 in,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Blk Iron,3/4-10,5/16,Gr 8,NOT STATED,2.8315412998199463,False
+L3053611,Cable Tie,Nylon 6/6,200 mm,NOT STATED,40 lb,Black,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.776446580886841,False
+L3067632,Hex Flange Bolt,Steel,M14x2.0,NOT STATED,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.82911229133606,False
+L3207488,Hex Cap Screw,NOT STATED,3/8-16,2 in,Grade 5,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.6789891719818115,False
+L3071256,Sheet Metal Screw,NOT STATED,#12,1-1/4 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8262686729431152,False
+L3207090,Socket Head Cap Screw,Alloy Steel,M24x3.0,80 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.812772750854492,False
+L3094848,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,6 mil,Purple,SUCCESS,Coupling,Nitrile,6 mil,Not stated,NOT STATED,Purple,2.516364574432373,False
+L3096602,JIC 90 Degree Elbow Adapter,Steel,-6 JIC x 1/2 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Coupling,Stainless 18-8,JIC 90 elbow,X 2 JIC X 1/2 NPT,NOT STATED,Zinc Plated,3.2495694160461426,False
+L3089456,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,NOT STATED,SUCCESS,Safety Glasses,PC,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.5717132091522217,False
+L3095833,O-Ring,EPDM,-038,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,EPDM,90A,NOT STATED,NOT STATED,NOT STATED,2.6836636066436768,False
+L3146866,Hex Cap Screw,NOT STATED,M10x1.5,70 mm,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.819761276245117,False
+L3176219,Jobber Drill Bit,HSS,3 mm,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.845686912536621,False
+L3109262,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.848597764968872,False
+L3006195,Hex Flange Bolt,Steel,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 10.9,Black Oxide,2.966823101043701,False
+L3087538,Flap Disc,Aluminum Oxide,5 in,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.808183431625366,False
+L3008503,Disposable Nitrile Gloves,NOT STATED,XL,NOT STATED,6 mil,NOT STATED,SUCCESS,Coupling,Nitrile,XL,6 mil,NOT STATED,NOT STATED,2.5358450412750244,False
+L3211740,Flap Disc,Aluminum Oxide,7 in,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.857856273651123,False
+L3042759,Cable Tie,Nylon 6/6,200 mm,NOT STATED,50 lb,Black,SUCCESS,Coupling,Nylon,200 mm,50 lb,NOT STATED,Black,2.5744409561157227,False
+L3182770,Disposable Nitrile Gloves,Nitrile,2XL,NOT STATED,6 mil,NOT STATED,SUCCESS,Coupling,Nitrile,2 XL,6 mil,NOT STATED,NOT STATED,2.58172345161438,False
+L3205945,Carriage Bolt,NOT STATED,1/4-20,3/4 in,Grade 5,NOT STATED,SUCCESS,Carriage Bolt,Blk Iron,.375-16,LG,GR 5,NOT STATED,2.766165018081665,False
+L3136288,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.875689744949341,False
+L3124744,Hex Cap Screw,Steel,M10x1.5,16 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.826344490051269,False
+L3188242,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Clear,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.842234373092652,False
+L3153836,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1 in,Grade 8,Plain,2.804615259170532,False
+L3207601,Sheet Metal Screw,NOT STATED,#8,NOT STATED,Hex Washer Head,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,Plain,2.752402782440185,False
+L3110551,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8150060176849365,False
+L3207593,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,12-10 AWG,Red,SUCCESS,Coupling,Nylon,12-10 AWG,NOT STATED,NOT STATED,Red,2.665208339691162,False
+L3101022,Flat Washer,Alloy Steel,#10,NOT STATED,Hardened,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.799032926559448,False
+L3191965,Hex Flange Bolt,Steel,M16x2.0,70 mm,Class 8.8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7836194038391118,False
+L3034553,Hex Flange Bolt,NOT STATED,1/2-13,3/4 in,Grade 5,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7657999992370605,False
+L3173626,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7762198448181152,False
+L3175735,Hex Flange Bolt,NOT STATED,M12x1.75,60 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.829699277877808,False
+L3169227,JIC Straight Adapter,Stainless 316,-6 JIC x 1/4 NPT,NOT STATED,JIC 37,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,X 2 LG,GR 8,NOT STATED,3.024256944656372,False
+L3015830,Hex Cap Screw,Steel,7/16-14,5 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8107590675354004,False
+L3000847,Hex Flange Bolt,Steel,1/4-20,1/2 in,Grade 5,Black Oxide,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.8998794555664062,False
+L3036867,Hex Flange Bolt,Alloy Steel,M5x0.8,50 mm,Class 12.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.80771541595459,False
+L3182528,Cable Tie,Nylon 6/6,4 in,NOT STATED,NOT STATED,Natural,SUCCESS,Coupling,Nylon,"4""",NOT STATED,NOT STATED,NOT STATED,2.54033637046814,False
+L3204558,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,4 mil,Purple,SUCCESS,Coupling,Nitrile,4 MIL,X 2 LG,NOT STATED,Purple,2.577046632766724,False
+L3121560,Hex Nut,Alloy Steel,1-8,NOT STATED,Grade 8,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,3.0524210929870605,False
+L3163165,Hex Cap Screw,Steel,M14x2.0,100 mm,Class 10.9,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8100154399871826,False
+L3028232,Hex Cap Screw,Steel,5/16-18,2-1/2 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.312-18 x 2-1/2,2-1/2 in,Grade 2,NOT STATED,3.1097919940948486,False
+L3021661,Hex Flange Bolt,NOT STATED,3/8-16,1-3/4 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,3/8-16,2 in,Grade 8,Bright,2.6650636196136475,False
+L3198061,Jobber Drill Bit,HSS,10/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,2 in,NOT STATED,NOT STATED,2.702343225479126,False
+L3210209,Hex Cap Screw,NOT STATED,3/8-16,1-3/4 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.375-16,1-3/4 in,Grade 8,Plain,2.7412469387054443,False
+L3103681,90 Degree Elbow,Stainless 316,1-1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,2 in,Class 8.8,NOT STATED,3.017350435256958,False
+L3127006,Disposable Nitrile Gloves,Nitrile,M,NOT STATED,4 mil,Black,SUCCESS,Coupling,Nitrile,M,4 MIL,NOT STATED,BLACK,2.4886391162872314,False
+L3186675,Jobber Drill Bit,Cobalt,14/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.76940655708313,False
+L3089432,Jobber Drill Bit,HSS,10 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,HSS,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8031880855560303,False
+L3217403,Hex Nut,Steel,3/8-16,NOT STATED,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,Plain,2.650113105773926,False
+L3180682,Hex Cap Screw,NOT STATED,1/2-13,4 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Gr5,1/2-13,"X4""",NOT STATED,NOT STATED,2.751293420791626,False
+L3125094,Hex Flange Bolt,Steel,M6x1.0,40 mm,Class 10.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.808993101119995,False
+L3021738,Split Lock Washer,Alloy Steel,M24,NOT STATED,Hardened,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.867469310760498,False
+L3052013,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,Bright,2.8769607543945312,False
+L3221191,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7987818717956543,False
+L3062600,Hex Cap Screw,Alloy Steel,M10x1.5,30 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 30 MM,CL12.9,BLK,3.0704784393310547,False
+L3205580,Hex Cap Screw,Steel,3/4-10,6 in,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.898577213287353,False
+L3141858,Carriage Bolt,NOT STATED,1/4-20,1/2 in,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Black Iron,.25-20,X 1/2in,NOT STATED,BLACK OXIDE,2.964890718460083,False
+L3034298,Nylon Insert Lock Nut,Alloy Steel,1-8,NOT STATED,Grade 8,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR8,Bright,2.827293872833252,False
+L3023717,JIC 90 Degree Elbow Adapter,Steel,-10 JIC x 1 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8023531436920166,False
+L3209657,Hex Cap Screw,Alloy Steel,M8x1.25,100 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 100,Class 8.8,NOT STATED,3.14077377319336,False
+L3223941,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Coupling,Brass,1-1/4 in,90,150 PSI,NOT STATED,2.745051860809326,False
+L3089298,Hex Flange Bolt,Stainless 18-8,M20x2.5,35 mm,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,NOT STATED,2.8916501998901367,False
+L3083909,Hex Nut,Stainless 18-8,M5x0.8,NOT STATED,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.788015365600586,False
+L3025633,Wood Screw,Stainless 18-8,#6,1 in,Flat Head Phillips,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.9157052040100098,False
+L3097937,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Clear,SUCCESS,Safety Glasses,PC,NOT STATED,NOT STATED,NOT STATED,Clear,2.476897954940796,False
+L3169078,Carriage Bolt,NOT STATED,1-8,5 in,Grade 5,NOT STATED,SUCCESS,Carriage Bolt,Stainless 18-8,X 5 LG,LG,GR 5,NOT STATED,2.797884941101074,False
+L3087395,Flap Disc,Aluminum Oxide,5 in,NOT STATED,60 Grit,NOT STATED,SUCCESS,Coupling,Blk Iron,5 in,60 gr,NOT STATED,NOT STATED,2.652095317840576,False
+L3056396,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,Grade 8,Plain,2.853926181793213,False
+L3175402,Socket Head Cap Screw,Alloy Steel,5/8-11,3 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Alloy Steel,5/8-11 x 3 in,3 in,Grade 8,Black Oxide,2.952350854873657,False
+L3038350,Hex Flange Bolt,Alloy Steel,M8x1.25,12 mm,Class 12.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.824289321899414,False
+L3096359,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.841667413711548,False
+L3064555,Hex Flange Bolt,Steel,7/16-14,5 in,Grade 2,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8222005367279053,False
+L3056874,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,12-10 AWG,Yellow,SUCCESS,Heat Shrink Butt Splice,Nylon,12-10 AWG,Not Stated,Not Stated,Yellow,2.876616954803467,False
+L3178087,Grinding Wheel,Aluminum Oxide,125 mm,3 mm,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8411612510681152,False
+L3160543,O-Ring,Viton,-024,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,Viton,024 70A,X 2 LG,NOT STATED,NOT STATED,2.821729898452759,False
+L3074936,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,300 mm,120 lb,NOT STATED,NOT STATED,2.689852237701416,False
+L3145656,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Smoke,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8140761852264404,False
+L3112041,Hex Cap Screw,Steel,5/8-11,1-1/4 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8963539600372314,False
+L3085433,Threaded Rod,Steel,3/8-16,36 in,Grade 5,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.803138017654419,False
+L3164363,Hex Flange Bolt,Stainless 316,5/16-18,5 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,5 in,Grade 8,Plain,2.9077811241149902,False
+L3083641,Hex Cap Screw,Steel,M10x1.5,25 mm,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.871488332748413,False
+L3168947,Hex Cap Screw,Steel,M16x2.0,25 mm,NOT STATED,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8149147033691406,False
+L3157092,Hex Flange Bolt,NOT STATED,M14x2.0,100 mm,Class 10.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.812258720397949,False
+L3224261,Flap Disc,Ceramic,5 in,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.795008420944214,False
+L3021956,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.842984437942505,False
+L3021363,Hex Flange Bolt,Alloy Steel,M8x1.25,20 mm,Class 12.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.782538414001465,False
+L3099865,Hex Flange Bolt,Stainless 316,5/8-11,1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,".5""",316SS,Class 8.8,UNPLATED,2.843703031539917,False
+L3216197,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.744358539581299,False
+L3026137,Hex Flange Bolt,Steel,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7933826446533203,False
+L3173042,Hex Flange Bolt,Steel,1/2-13,3-1/2 in,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.8474838733673096,False
+L3070168,Cable Tie,Nylon 6/6,4 in,NOT STATED,50 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.78677749633789,False
+L3137525,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,Amber,SUCCESS,Safety Glasses Amber,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.706581354141236,False
+L3071983,Square End Mill,Carbide,3/4 in,NOT STATED,2 Flute,Uncoated,SUCCESS,Endmill,Uncoated,3/4 in,,NOT STATED,Plain,2.5632712841033936,False
+L3205868,Carriage Bolt,Stainless 18-8,1/2-13,3 in,18-8,Plain,SUCCESS,Carriage Bolt,Stainless 18-8,18-8,LG,18-8,NOT STATED,2.8454582691192627,False
+L3130840,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Indoor/Outdoor,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.858023166656494,False
+L3062736,Hex Cap Screw,Alloy Steel,M24x3.0,20 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8440158367156982,False
+L3014625,Hex Flange Bolt,Steel,M12x1.75,60 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 8.8,Zinc Plated,2.949544906616211,False
+L3185847,Jobber Drill Bit,Carbide,14/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,2 in,NOT STATED,Black Oxide,2.713350296020508,False
+L3016555,Hex Flange Bolt,Alloy Steel,M14x2.0,30 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.867276906967163,False
+L3218121,Carriage Bolt,Steel,1-8,5 in,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Stainless 18-8,"1-8 x 5""","5"" LG",Class 8.8,NOT STATED,3.049333095550537,False
+L3185128,O-Ring,EPDM,-031,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,EPDM,70A,NOT STATED,NOT STATED,NOT STATED,2.59167218208313,False
+L3134247,Jobber Drill Bit,HSS,10 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,HSS,10 mm,X 2 LG,NOT STATED,NOT STATED,2.7258403301239014,False
+L3033387,Flap Disc,Zirconia,125 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8332300186157227,False
+L3223675,Flat Washer,NOT STATED,M5,NOT STATED,DIN 125,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.79179310798645,False
+L3060497,Wood Screw,NOT STATED,#14,3/4 in,Pan Head Phillips,Black Phosphate,SUCCESS,Hex Cap Screw,Steel,.75-14,2 in,Grade 5,NOT STATED,2.640817403793335,False
+L3214020,Jobber Drill Bit,Carbide,28/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Oxide,28/64 in,1/Ea,NOT STATED,NOT STATED,2.896338701248169,False
+L3204335,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,12-10 AWG,Yellow,SUCCESS,Coupling,NYLON,12-10 AWG,X 2 LG,NOT STATED,YELLOW,2.7682809829711914,False
+L3045682,Carriage Bolt,Alloy Steel,1/2-13,3 in,Grade 8,Zinc Plated,SUCCESS,Carriage Bolt,Alloy Steel,1/2-13 x 3 in,3 in,Grade 8,Zinc Plated,2.9570300579071045,False
+L3084357,Grinding Wheel,Zirconia,180 mm,1/8 in,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.800621032714844,False
+L3041351,Hex Cap Screw,Steel,1/2-13,NOT STATED,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8491878509521484,False
+L3103171,Hex Flange Bolt,Steel,1/4-20,2-1/2 in,NOT STATED,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.823334217071533,False
+L3212387,O-Ring,NOT STATED,-015,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,90a,-015,NOT STATED,NOT STATED,2.8041954040527344,False
+L3029308,Carriage Bolt,Alloy Steel,#10-24,1 in,NOT STATED,NOT STATED,SUCCESS,Carriage Bolt,Alloy Steel,X 1in,NOT STATED,NOT STATED,NOT STATED,2.799732446670532,False
+L3189910,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.843926191329956,False
+L3017438,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.87003231048584,False
+L3197314,Hex Cap Screw,Alloy Steel,M5x0.8,80 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.857546806335449,False
+L3025495,90 Degree Elbow,Brass,1-1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8860533237457275,False
+L3194295,Hex Nipple,Brass,3/4 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.375-16,1-1/4 in,Grade 5,NOT STATED,2.9197194576263428,False
+L3189998,Socket Head Cap Screw,Stainless 18-8,M20x2.5,60 mm,A2,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,150 PSI,Bright,2.8597354888916016,False
+L3171665,Hex Cap Screw,NOT STATED,M16x2.0,25 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8879799842834477,False
+L3121762,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,4 mil,Purple,SUCCESS,Coupling,Nitrile,L4 MIL,40 mm,NOT STATED,NOT STATED,2.6499040126800537,False
+L3015546,Hex Cap Screw,Steel,M16x2.0,25 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8243777751922607,False
+L3072645,Square End Mill,Carbide,3/8 in,NOT STATED,2 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Carbon Steel,3/8-16,2 in,NOT STATED,NOT STATED,2.696019172668457,False
+L3166522,Hex Cap Screw,Steel,1/4-20,1 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8470773696899414,False
+L3175864,Hex Nut,Steel,5/8-11,NOT STATED,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7981770038604736,False
+L3139893,Self-Drilling Screw,Steel,#10,1 in,Hex Washer Head,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8144423961639404,False
+L3007317,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8550524711608887,False
+L3218933,Flat Washer,Stainless 18-8,7/16,NOT STATED,18-8,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,Plain,2.9636738300323486,False
+L3220101,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.798433780670166,False
+L3022623,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.791101217269897,False
+L3085570,Carriage Bolt,Steel,5/16-18,3-1/2 in,Grade 5,Plain,SUCCESS,Carriage Bolt,Blk Iron,.75-10,5 in,NOT STATED,UNPLATED,2.7589497566223145,False
+L3051531,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Coupling,Stainless 18-8,.375-16,X 2 LG,GR 8,Bright,2.8589255809783936,False
+L3072174,Hex Flange Bolt,Stainless 316,M8x1.25,25 mm,A4,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,Grade 8,Bright,2.7994964122772217,False
+L3215613,Worm Gear Hose Clamp,Zinc Plated Steel,7-13 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Zinc Steel,7-13 Mm,X 2 LG,NOT STATED,NOT STATED,2.780707597732544,False
+L3111591,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,300 mm,120 lb,NOT STATED,NOT STATED,2.7061071395874023,False
+L3220789,Wire Connector,Nylon,Butt Splice,NOT STATED,16-14 AWG,NOT STATED,SUCCESS,Butt Splice,Nylon,16-14 AWG,X 2 LG,NOT STATED,NOT STATED,2.8673665523529053,False
+L3153022,Jobber Drill Bit,Carbide,12 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.841039657592773,False
+L3034127,Self-Drilling Screw,NOT STATED,#10,2 in,Flat Head Phillips,Black Phosphate,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.877474784851074,False
+L3035688,Flap Disc,Ceramic,115 mm,NOT STATED,60 Grit,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.820714473724365,False
+L3163164,Hex Cap Screw,Steel,1/2-13,4 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.819153070449829,False
+L3054600,Hex Flange Bolt,NOT STATED,M20x2.5,16 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.796960830688477,False
+L3033085,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,NOT STATED,Blue,SUCCESS,Heat Shrink Butt Splice,Nylon,NOT STATED,NOT STATED,NOT STATED,Blue,2.7018418312072754,False
+L3196427,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,Bright,2.773118734359741,False
+L3224862,Hex Cap Screw,Alloy Steel,M6x1.0,20 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,UNPLATED,2.9049277305603027,False
+L3121517,O-Ring,Buna-N,-016,NOT STATED,90A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.843061208724976,False
+L3017385,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.91638445854187,False
+L3121999,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8066558837890625,False
+L3124393,O-Ring,Silicone,-006,NOT STATED,70A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.82541298866272,False
+L3062568,Jobber Drill Bit,Cobalt,12/64 in,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Cobalt,"12/64""",X 2 LG,NOT STATED,NOT STATED,2.8774070739746094,False
+L3205201,Hex Flange Bolt,Alloy Steel,M6x1.0,50 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.85364842414856,False
+L3175619,Flap Disc,Aluminum Oxide,125 mm,NOT STATED,40 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.788561582565308,False
+L3216705,Carriage Bolt,NOT STATED,3/8-16,6 in,Grade 2,Plain,SUCCESS,Carriage Bolt,Steel,.375-16,"X6""",Grade 2,PLAIN,2.668621301651001,False
+L3033253,Cable Tie,Nylon 6/6,4 in,NOT STATED,18 lb,NOT STATED,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.0306289196014404,False
+L3180205,Wood Screw,Steel,#10,2-1/2 in,Pan Head Phillips,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.830129623413086,False
+L3122740,Carriage Bolt,Steel,7/16-14,1-1/4 in,Grade 5,NOT STATED,SUCCESS,Carriage Bolt,Steel,7/16 UNC X 1-1/4in,1-1/4 in,GR 5,NOT STATED,3.1333558559417725,False
+L3016417,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.839810848236084,False
+L3011782,Cable Tie,Nylon 6/6,6 in,NOT STATED,40 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8088274002075195,False
+L3144603,Hex Cap Screw,NOT STATED,1/4-20,5 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.805005550384521,False
+L3116936,Flap Disc,Aluminum Oxide,125 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Coupling,Stainless 18-8,.75-10,2 in NPT,GR 8,Bright,2.883125305175781,False
+L3056360,Hex Cap Screw,Steel,M8x1.25,40 mm,Class 8.8,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8213047981262207,False
+L3075645,Hex Flange Bolt,NOT STATED,3/8-16,NOT STATED,Grade 2,Plain,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,GR 5,NOT STATED,2.716139316558838,False
+L3193270,Cable Tie,Nylon 6/6,4 in,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,4 in,120 lb,NOT STATED,NOT STATED,2.669112205505371,False
+L3210951,Carriage Bolt,Stainless 18-8,1/2-13,3 in,18-8,Plain,SUCCESS,Carriage Bolt,Stainless 18-8,3/8-16,LG 18-8,18-8,PLAIN,3.073394060134888,False
+L3128151,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,4 mil,Black,SUCCESS,Coupling,Nitrile,M12x1.75,X 2 LG,NOT STATED,NOT STATED,2.846914529800415,False
+L3194616,Disposable Nitrile Gloves,Nitrile,M,NOT STATED,8 mil,Blue,SUCCESS,Coupling,Nitrile,M,8 MIL,NOT STATED,BLUE,2.452017068862915,False
+L3142679,Hex Cap Screw,NOT STATED,M20x2.5,60 mm,Class 8.8,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8448917865753174,False
+L3001797,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Smoke,SUCCESS,Safety Glasses,PC,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.5926525592803955,False
+L3143776,Hex Cap Screw,Stainless 316,3/8-16,2-1/2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,316,316SS,NOT STATED,3.037226915359497,False
+L3020220,Socket Head Cap Screw,Alloy Steel,M14x2.0,25 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.781668186187744,False
+L3000655,Flap Disc,NOT STATED,5 in,NOT STATED,60 Grit,Type 29,INVALID_RESPONSE,,,,,,,2.816959381103516,False
+L3092025,Carriage Bolt,Steel,3/4-10,1-1/2 in,Grade 5,Plain,SUCCESS,Carriage Bolt,Carbon Steel,3/4 x 1.5,X 2 LG,CS,UNPLATED,2.827813148498535,False
+L3167883,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.7836413383483887,False
+L3122424,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Amber,SUCCESS,Safety Glasses,PC,amber,not specified,NOT STATED,NOT STATED,2.4380104541778564,False
+L3134172,Disposable Nitrile Gloves,NOT STATED,S,NOT STATED,4 mil,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.806692123413086,False
+L3189173,Hex Nut,Steel,#10-24,NOT STATED,Grade 2,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7818257808685303,False
+L3142917,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Cobalt,.75-10,X 2 LG,NOT STATED,Bright,2.7485947608947754,False
+L3085873,Carriage Bolt,NOT STATED,1-8,5 in,Grade 2,Zinc Plated,SUCCESS,Carriage Bolt,Zinc,"X5""",FOR MAINT DEPT,GR2,NOT STATED,2.6889328956604004,False
+L3157342,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7872674465179443,False
+L3058976,Jobber Drill Bit,Carbide,6.5 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Carbide,6.5 mm,1/Ea,NOT STATED,Bright,2.6527161598205566,False
+L3124565,Hex Cap Screw,NOT STATED,#10-24,1-1/2 in,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8271644115448,False
+L3110664,Threaded Rod,Steel,M14x2.0,2000 mm,Class 10.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 10.9,Zinc Plated,3.0022952556610107,False
+L3071501,Hex Flange Bolt,Stainless 18-8,M5x0.8,40 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8251969814300537,False
+L3068139,Carriage Bolt,Stainless 18-8,1/2-13,NOT STATED,18-8,NOT STATED,SUCCESS,Carriage Bolt,Stainless 18-8,.75-10,X 2 LG,18-8,NOT STATED,3.0215635299682617,False
+L3001582,Hex Flange Bolt,NOT STATED,1/4-20,1-3/4 in,Grade 2,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.831504344940185,False
+L3118998,Socket Head Cap Screw,Alloy Steel,1-8,6 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,Grade 8,Bright,2.8315677642822266,False
+L3146962,Socket Head Cap Screw,NOT STATED,#10-24,3 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.855586051940918,False
+L3072684,Hex Flange Bolt,Steel,1-8,1 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8354268074035645,False
+L3082250,Hex Cap Screw,Steel,M12x1.75,100 mm,Class 8.8,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 8.8,NOT STATED,2.943932056427002,False
+L3161742,Socket Head Cap Screw,Alloy Steel,M12x1.75,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.856091260910034,False
+L3107740,Square End Mill,HSS,1/8 in,NOT STATED,2 Flute,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8612048625946045,False
+L3084083,Flap Disc,Ceramic,180 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.869410753250122,False
+L3120020,Hex Cap Screw,Stainless 316,M6x1.0,100 mm,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,2.913431167602539,False
+L3074718,Wood Screw,NOT STATED,#10,1 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.798369884490967,False
+L3113242,Grinding Wheel,NOT STATED,180 mm,6 mm,NOT STATED,NOT STATED,SUCCESS,Grinding Disc,Not Stated,180mm x 6mm,LG,NOT STATED,NOT STATED,2.781590461730957,False
+L3078951,Carriage Bolt,NOT STATED,#10-24,5 in,Grade 2,Black Oxide,SUCCESS,Carriage Bolt,Black Iron,.375-16,5 LG,GR 5,NOT STATED,2.775026559829712,False
+L3175908,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7745373249053955,False
+L3186891,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,300 mm,120 lb,NOT STATED,Natural,2.628577470779419,False
+L3199308,JIC 90 Degree Elbow Adapter,NOT STATED,-8 JIC x 1 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.875340223312378,False
+L3068890,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.7834601402282715,False
+L3018241,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,6 mil,Purple,SUCCESS,Coupling,Nitrile,L,6 mil,NOT STATED,Purple,2.4920196533203125,False
+L3104266,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,12-10 AWG,Yellow,SUCCESS,Coupling,Nylon,12-10 AWG,NOT STATED,NOT STATED,Yellow Nylon,2.7617671489715576,False
+L3121279,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.625-11,11mm,Class 8.8,Plain,3.0635111331939697,False
+L3096648,O-Ring,Buna-N,-029,NOT STATED,90A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8601415157318115,False
+L3047236,Threaded Rod,Alloy Steel,M10x1.5,2000 mm,Class 12.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.843001365661621,False
+L3094028,Jobber Drill Bit,HSS,10/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.922926664352417,False
+L3003502,Hex Cap Screw,Stainless 316,3/8-16,3 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,X 3in,Grade 8,NOT STATED,3.0128910541534424,False
+L3001040,Carriage Bolt,Steel,1-8,1-3/4 in,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Black Iron,.375-16,1-3/4in,Grd 8,Black Oxide,2.924431324005127,False
+L3156538,Carriage Bolt,Steel,7/16-14,3 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Carriage Bolt,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8415157794952397,False
+L3152680,Hex Cap Screw,Alloy Steel,M10x1.5,30 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.878474235534668,False
+L3219947,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.770610809326172,False
+L3195540,Hex Cap Screw,NOT STATED,1/4-20,1 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8239986896514893,False
+L3046390,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.890859842300415,False
+L3185143,JIC Straight Adapter,Steel,-6 JIC x 1/4 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8302853107452397,False
+L3161135,Hex Cap Screw,NOT STATED,1/2-13,6 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8227319717407227,False
+L3034456,Hex Flange Bolt,NOT STATED,1/2-13,3-1/2 in,Grade 5,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.833936929702759,False
+L3152024,Cable Tie,Nylon 6/6,6 in,NOT STATED,40 lb,Natural,SUCCESS,Coupling,Nylon,6 in,40 lb,NOT STATED,Natural,2.5362260341644287,False
+L3224445,Hex Flange Bolt,Steel,#10-24,3-1/2 in,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.840559959411621,False
+L3061830,Hex Cap Screw,NOT STATED,M8x1.25,40 mm,Class 8.8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.801657199859619,False
+L3192889,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,2 in,NOT STATED,NOT STATED,2.750519037246704,False
+L3079538,Hex Flange Bolt,Alloy Steel,M8x1.25,50 mm,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.863670110702514,False
+L3161619,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,300 MM,120 LB,NOT STATED,NOT STATED,2.723714828491211,False
+L3219284,Hex Nut,Steel,5/8-11,NOT STATED,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8357534408569336,False
+L3058019,Jobber Drill Bit,NOT STATED,30/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8899738788604736,False
+L3008426,Hex Flange Bolt,Steel,3/4-10,2 in,Grade 2,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.859026432037353,False
+L3009716,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.848454236984253,False
+L3163646,JIC Straight Adapter,Steel,-10 JIC x 3/8 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8024587631225586,False
+L3033225,Hex Flange Bolt,NOT STATED,1/4-20,1-3/4 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8368477821350098,False
+L3217832,Hex Flange Bolt,Steel,1/2-13,NOT STATED,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8118293285369877,False
+L3202523,Flap Disc,NOT STATED,115 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.796648502349853,False
+L3092658,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.831164121627808,False
+L3041454,Hex Flange Bolt,NOT STATED,M20x2.5,80 mm,Class 10.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8154289722442627,False
+L3144774,Flap Disc,Aluminum Oxide,4-1/2 in,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.841894149780273,False
+L3151179,Carriage Bolt,NOT STATED,5/8-11,1-1/2 in,Grade 5,Black Oxide,SUCCESS,Carriage Bolt,Black Iron,.375-16,2 in,GR5,BLACK OXIDE,2.7495853900909424,False
+L3119836,Hex Flange Bolt,NOT STATED,5/8-11,2-1/2 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8180370330810547,False
+L3163397,Socket Head Cap Screw,Stainless 18-8,M20x2.5,60 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8048102855682373,False
+L3083402,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.763874053955078,False
+L3216927,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.812087059020996,False
+L3216695,Disposable Nitrile Gloves,Nitrile,M,NOT STATED,8 mil,Purple,SUCCESS,Coupling,Nitrile,M,8 MIL,NOT STATED,NOT STATED,2.5603296756744385,False
+L3048791,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Indoor/Outdoor,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.844749927520752,False
+L3003602,Hex Flange Bolt,NOT STATED,1/4-20,5 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8254618644714355,False
+L3167779,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1 in,Grade 8,Bright,2.87703013420105,False
+L3038719,Tee,Stainless 316,1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Coupling,SS316,"1/2"" NPT",3000 PSI,Class 8.8,NOT STATED,2.9679574966430664,False
+L3198993,Grinding Wheel,Zirconia,4-1/2 in,3 mm,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.806330680847168,False
+L3000374,JIC Straight Adapter,NOT STATED,-16 JIC x 1 NPT,NOT STATED,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.9004340171813965,False
+L3141979,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Clear,SUCCESS,Coupling,PC,NOT STATED,X 2 LG,NOT STATED,NOT STATED,2.641345739364624,False
+L3045914,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8268673419952397,False
+L3223184,Hex Flange Bolt,Steel,7/16-14,NOT STATED,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.831980466842652,False
+L3120234,Flap Disc,Zirconia,180 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Coupling,Stainless 18-8,ZA,180 MM,Type 29,NOT STATED,2.887493133544922,False
+L3021609,Hex Flange Bolt,NOT STATED,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.792155265808105,False
+L3056601,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,Grade 8,Bright,2.8370652198791504,False
+L3178314,Threaded Rod,Steel,M8x1.25,1000 mm,Class 8.8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 8.8,Plain,2.8429107666015625,False
+L3099403,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.771869659423828,False
+L3024321,Hex Flange Bolt,Stainless 316,M6x1.0,80 mm,A4,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 80 mm,Grade 8,NOT STATED,3.019475221633911,False
+L3004781,Hex Flange Bolt,NOT STATED,3/4-10,5 in,NOT STATED,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.858501672744751,False
+L3146268,Socket Head Cap Screw,Stainless 316,1/2-13,1/2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,"5""",GR 8,Bright,2.860607624053955,False
+L3115954,Cable Tie,NOT STATED,4 in,NOT STATED,40 lb,Natural,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.034738540649414,False
+L3015217,Hex Cap Screw,Steel,5/16-18,3-1/2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.836642980575561,False
+L3210427,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,12-10 AWG,Yellow,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8071882724761963,False
+L3082698,Wire Connector,Nylon,Ring Terminal 1/4 in,NOT STATED,16-14 AWG,Yellow,SUCCESS,Coupling,Nylon,Term 16-14 Awg,X 2 LG,NOT STATED,Yellow,2.7794432640075684,False
+L3150167,Flap Disc,Aluminum Oxide,125 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Coupling,Aluminum,29mm,125mm,NOT STATED,Oxide,2.663407802581787,False
+L3001407,O-Ring,NOT STATED,-036,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.375-16,X 2 LG,GR 8,NOT STATED,2.9473438262939453,False
+L3164848,Carriage Bolt,NOT STATED,1-8,1-3/4 in,Grade 8,Plain,SUCCESS,Carriage Bolt,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.93670916557312,False
+L3201610,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Safety Glasses,PC,Clear,Not Stated,Anti-Fog,Not Stated,2.4857096672058105,False
+L3148978,Socket Set Screw,Alloy Steel,M5x0.8,25 mm,Cup Point,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.786298990249634,False
+L3104039,Wood Screw,NOT STATED,#6,1-1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8324270248413086,False
+L3112681,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,22-18 AWG,Yellow,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.855766534805298,False
+L3046251,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog/Anti-Scratch,Amber,SUCCESS,Carriage Bolt,Cobalt,CS,X 2 LG,NOT STATED,NOT STATED,2.671926975250244,False
+L3071773,Square End Mill,Carbide,1/2 in,NOT STATED,2 Flute,Uncoated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7978076934814453,False
+L3204842,Hex Cap Screw,NOT STATED,#10-24,1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.832798719406128,False
+L3145075,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,12-10 AWG,NOT STATED,SUCCESS,Heat shrink butt splice,nylon,12-10 AWG,not specified,not stated,plain,2.709014415740967,False
+L3117118,Hex Flange Bolt,Alloy Steel,1/4-20,2-1/2 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.810096025466919,False
+L3009036,Worm Gear Hose Clamp,Stainless 316,11-20 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Hose Clamp,Stainless 18-8,11-20 MM,X 2 LG,NOT STATED,NOT STATED,3.020321846008301,False
+L3072932,Hex Cap Screw,Steel,M8x1.25,40 mm,Class 8.8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.838742017745972,False
+L3219595,Hex Cap Screw,Stainless 18-8,5/16-18,1-1/2 in,18-8,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.312-18,X 1-1/2 LG,18-8,NOT STATED,3.195699453353882,False
+L3013151,Sheet Metal Screw,Steel,#10,1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7889325618743896,False
+L3115293,Cable Tie,Nylon 6/6,11 in,NOT STATED,50 lb,Natural,SUCCESS,Coupling,Nylon,NAURAL,50 lb,NOT STATED,NOT STATED,2.6139869689941406,False
+L3121748,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,16-14 AWG,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8056070804595947,False
+L3163356,Flap Disc,Aluminum Oxide,7 in,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.800332546234131,False
+L3118932,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,12-10 AWG,Yellow,SUCCESS,Heat shrink splice,nylon,12-10 AWG,not specified,not stated,yellow,2.650130033493042,False
+L3045943,Hex Cap Screw,Alloy Steel,3/4-10,5 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,3/4-10,1-1/4 in,Grade 5,NOT STATED,3.116829633712769,False
+L3028189,Hex Cap Screw,Alloy Steel,M5x0.8,80 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,150 PSI,Bright,2.8206775188446045,False
+L3009499,Hex Flange Bolt,NOT STATED,M6x1.0,60 mm,Class 8.8,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8066585063934326,False
+L3015572,Hex Cap Screw,Stainless 316,1/4-20,2-1/2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,Grade 8,Plain,2.837883234024048,False
+L3014519,Hex Cap Screw,Steel,1/2-13,1/2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8080108165740967,False
+L3111249,Threaded Rod,Steel,M8x1.25,2000 mm,Class 8.8,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7785255908966064,False
+L3098440,Tee,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Pipe Tee,Blk Iron,1-1/4 in NPT,X 2 LG,150 PSI,NOT STATED,2.879112958908081,False
+L3075456,Jobber Drill Bit,Carbide,4 mm,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.813413619995117,False
+L3193535,Hex Flange Bolt,Steel,7/16-14,NOT STATED,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8576056957244877,False
+L3021500,Hex Flange Bolt,Steel,#10-24,3 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7876672744750977,False
+L3134951,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,12-10 AWG,Yellow,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8689827919006348,False
+L3055718,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8161721229553223,False
+L3111021,Grinding Wheel,Aluminum Oxide,4-1/2 in,NOT STATED,NOT STATED,Type 27,SUCCESS,Grinding Disc,Alox Type 27,4-1/2 in,,NOT STATED,NOT STATED,2.887644052505493,False
+L3150133,Hex Nut,Steel,7/16-14,NOT STATED,Grade 8,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8337385654449463,False
+L3153192,O-Ring,Buna-N,-010,NOT STATED,70A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8675012588500977,False
+L3169412,Disposable Nitrile Gloves,Nitrile,M,NOT STATED,6 mil,Blue,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8152449131011963,False
+L3076287,Wire Connector,Nylon,Ring Terminal #10,NOT STATED,16-14 AWG,Yellow,SUCCESS,Coupling,Nylon,16-14 AWG,AWG,NOT STATED,YELLOW,2.6618845462799072,False
+L3151787,Jobber Drill Bit,HSS,6.5 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.9604625701904297,False
+L3148005,O-Ring,Buna-N,-015,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Nitrile,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.6563467979431152,False
+L3027867,Grinding Wheel,Aluminum Oxide,125 mm,1/8 in,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8310370445251465,False
+L3091409,Hex Flange Bolt,Steel,5/16-18,2-1/2 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.722738742828369,False
+L3070766,Hex Flange Bolt,NOT STATED,M12x1.75,60 mm,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8296260833740234,False
+L3110818,Carriage Bolt,Steel,3/4-10,2-1/2 in,Grade 8,Zinc Plated,SUCCESS,Carriage Bolt,Stainless steel,.75-10,2 in,Class 8.8,Bright,2.7533164024353027,False
+L3075195,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,2 in,NOT STATED,NOT STATED,2.7246639728546143,False
+L3085826,Hex Flange Bolt,Steel,M14x2.0,25 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.834624528884888,False
+L3110691,Hex Cap Screw,NOT STATED,M16x2.0,25 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8253204822540283,False
+L3207128,Grinding Wheel,NOT STATED,125 mm,3 mm,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.807450771331787,False
+L3019513,Cable Tie,Nylon 6/6,4 in,NOT STATED,18 lb,Natural,SUCCESS,Coupling,Nylon,4 in,18 lb,NOT STATED,Natural,2.4923102855682373,False
+L3134049,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Carbon Steel,3/8-16,2 in,NOT STATED,Plain,2.7005703449249268,False
+L3057238,Hex Cap Screw,NOT STATED,7/16-14,2-1/2 in,Grade 2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.812878131866455,False
+L3204313,Carriage Bolt,Stainless 18-8,5/16-18,6 in,NOT STATED,NOT STATED,SUCCESS,Carriage Bolt,Stainless 18-8,X 6in,NOT STATED,NOT STATED,NOT STATED,2.89037823677063,False
+L3011918,Cable Tie,Nylon 6/6,11 in,NOT STATED,40 lb,Black,SUCCESS,Coupling,Nylon,11 in,40 lb,NOT STATED,NOT STATED,2.5953469276428223,False
+L3084723,Square End Mill,Carbide,1/2 in,NOT STATED,2 Flute,Uncoated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.846519708633423,False
+L3133570,Hex Flange Bolt,Stainless 316,M14x2.0,30 mm,A4,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,2.9786503314971924,False
+L3032977,Jobber Drill Bit,Carbide,12 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8335936069488525,False
+L3058880,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Safety Glasses,PC,BOX 12,NOT STATED,NOT STATED,ANTI-FOG,2.722805976867676,False
+L3095027,Jobber Drill Bit,HSS,30/64 in,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,Bright,2.7454493045806885,False
+L3068848,O-Ring,Silicone,-033,NOT STATED,70A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.786777973175049,False
+L3113194,Square End Mill,Carbide,1/2 in,NOT STATED,2 Flute,Uncoated,SUCCESS,Hex Cap Screw,Carbon Steel,.375-16,2 in,NOT STATED,Uncoated,2.731811761856079,False
+L3215524,Flap Disc,Zirconia,125 mm,NOT STATED,40 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.855613946914673,False
+L3113390,Hex Cap Screw,Steel,M10x1.5,16 mm,NOT STATED,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.734215021133423,False
+L3087734,Hex Cap Screw,Steel,M16x2.0,25 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.780010223388672,False
+L3180726,Cable Tie,Nylon 6/6,300 mm,NOT STATED,NOT STATED,Natural,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.854654312133789,False
+L3186130,Flap Disc,NOT STATED,115 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.839372158050537,False
+L3158442,Hex Cap Screw,Alloy Steel,3/8-16,5 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,"X5""",Gr 8,NOT STATED,2.9300382137298584,False
+L3112888,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.844477891921997,False
+L3140108,Wood Screw,NOT STATED,#8,1-1/2 in,Flat Head Phillips,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8412187099456787,False
+L3134328,Hex Cap Screw,Steel,M16x2.0,25 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.808673143386841,False
+L3183567,Hex Cap Screw,Alloy Steel,M12x1.75,12 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,3.021160125732422,False
+L3072487,Carriage Bolt,Alloy Steel,1/2-13,6 in,NOT STATED,Zinc Plated,SUCCESS,Carriage Bolt,Zinc,"X6""",1/2-13,NOT STATED,Zinc Plated,2.7654058933258057,False
+L3223179,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.811424493789673,False
+L3189369,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Coupling,Brass,"90 Elbow, 1-1/4 in NPT",X 2 LG,150 PSI,NOT STATED,3.132237672805786,False
+L3026770,Grinding Wheel,Aluminum Oxide,4-1/2 in,3 mm,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8163986206054688,False
+L3037470,O-Ring,EPDM,-038,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,EPDM,90A,not specified,not stated,not stated,2.511815071105957,False
+L3219144,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.836369752883911,False
+L3176269,Wire Connector,Nylon,Ring Terminal 1/4 in,NOT STATED,16-14 AWG,Blue,SUCCESS,Coupling,Nylon,16-14 AWG,AWG,NOT STATED,BLUE,2.6333858966827397,False
+L3039290,O-Ring,Silicone,-037,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.375-16,X 2 LG,GR 8,NOT STATED,2.9495716094970703,False
+L3220435,Hex Flange Bolt,Steel,1/4-20,6 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.8801345825195312,False
+L3161557,Hex Cap Screw,Alloy Steel,M10x1.5,30 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Alloy Steel,M10-1.5,30mm,NOT STATED,Black Oxide,2.873155355453491,False
+L3169572,O-Ring,EPDM,-031,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,EPDM,70A,NOT STATED,NOT STATED,NOT STATED,2.611988306045532,False
+L3136346,O-Ring,EPDM,-038,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.853457450866699,False
+L3009495,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Black,SUCCESS,Coupling,Nylon,300 MM,120 LB,NOT STATED,BLACK,2.5956273078918457,False
+L3207448,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Hex Cap Screw,Alum oxide,115 mm,X 2 LG,NOT STATED,NOT STATED,2.7695298194885254,False
+L3048598,Hex Cap Screw,Steel,#10-24,2-1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.819199085235596,False
+L3036661,Hex Flange Bolt,NOT STATED,3/8-16,4 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.855733871459961,False
+L3056007,Hex Cap Screw,Steel,M6x1.0,60 mm,Class 10.9,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.804318904876709,False
+L3192641,Carriage Bolt,Stainless 18-8,7/16-14,1-3/4 in,18-8,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,3.044456720352173,False
+L3193077,Nylon Insert Lock Nut,Alloy Steel,1/4-20,NOT STATED,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.83918571472168,False
+L3071387,Carriage Bolt,Steel,3/8-16,3-1/2 in,Grade 2,Black Oxide,SUCCESS,Carriage Bolt,STEEL,3/8-16,3-1/2in,NOT STATED,NOT STATED,2.8588669300079346,False
+L3076112,Hex Flange Bolt,Alloy Steel,5/16-18,3-1/2 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Alloy Steel,5/16-18 x 3-1/2 in,3-1/2 in,Grade 8,Black Oxide,3.334601163864136,False
+L3174944,Jobber Drill Bit,HSS,12 mm,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.859782218933105,False
+L3049555,Worm Gear Hose Clamp,Stainless 316,17-32 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.9421606063842773,False
+L3102540,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,Blue,SUCCESS,Coupling,Nitrile,6 mil,NOT STATED,NOT STATED,Blue,2.53873348236084,False
+L3054394,Jobber Drill Bit,Carbide,4/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8307878971099854,False
+L3104634,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8255131244659424,False
+L3009141,JIC 90 Degree Elbow Adapter,Steel,-8 JIC x 1 NPT,NOT STATED,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7958791255950928,False
+L3189318,Hex Flange Bolt,Steel,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8120012283325195,False
+L3148770,Hex Cap Screw,Stainless 316,1/4-20,2-1/2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,3.07275390625,False
+L3185723,Flap Disc,Aluminum Oxide,4-1/2 in,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8433797359466557,False
+L3223891,Hex Cap Screw,Alloy Steel,5/16-18,3 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Alloy,.312-18,"3"" LG",GRD 8,BLACK OXIDE,2.842504978179932,False
+L3082689,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.816951274871826,False
+L3200468,Square End Mill,Carbide,1/2 in,NOT STATED,2 Flute,Uncoated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.862555742263794,False
+L3150636,Jobber Drill Bit,Carbide,14/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Oxide,14/64 in,NOT STATED,NOT STATED,NOT STATED,2.846986055374145,False
+L3224987,Wood Screw,NOT STATED,#12,2 in,Flat Head Phillips,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.829434871673584,False
+L3150322,Jobber Drill Bit,Carbide,6/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Cobalt,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8199260234832764,False
+L3051823,JIC Straight Adapter,Stainless 316,-4 JIC x 1 NPT,NOT STATED,JIC 37,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,2 in,GR 8,Bright,2.816598892211914,False
+L3086689,Carriage Bolt,NOT STATED,1/4-20,6 in,Grade 2,Plain,SUCCESS,Carriage Bolt,Blk Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.7983198165893555,False
+L3202279,Disposable Nitrile Gloves,Nitrile,L,NOT STATED,6 mil,Black,SUCCESS,Nitrile Gloves,Nitrile,6 mil,not specified,not stated,black,2.487962007522583,False
+L3163572,Hex Flange Bolt,NOT STATED,M20x2.5,30 mm,Class 8.8,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8076705932617188,False
+L3092147,Self-Drilling Screw,NOT STATED,#12,2-1/2 in,Pan Head Phillips,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7618937492370605,False
+L3145095,Hex Cap Screw,Steel,1/4-20,2-1/2 in,Grade 5,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.761554479598999,False
+L3205709,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.028284072875977,False
+L3087720,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Black Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.851238489151001,False
+L3040391,Jobber Drill Bit,Cobalt,6 mm,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Cobalt,.75-10,2 in,NOT STATED,NOT STATED,2.74381422996521,False
+L3075346,Flap Disc,Ceramic,7 in,NOT STATED,40 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7696237564086914,False
+L3157366,Wire Connector,Nylon,Butt Splice,NOT STATED,22-18 AWG,Blue,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8732540607452397,False
+L3209013,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,Grade 8,Bright,2.82369327545166,False
+L3102185,Hex Cap Screw,Stainless 18-8,5/16-18,6 in,18-8,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,NOT STATED,2.888512134552002,False
+L3015564,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.7472500801086426,False
+L3112822,Hex Flange Bolt,Steel,M12x1.75,60 mm,Class 8.8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.875023126602173,False
+L3006729,Flap Disc,Ceramic,4-1/2 in,NOT STATED,120 Grit,NOT STATED,SUCCESS,Coupling,Stainless 18-8,"4-1/2""",X 2 LG,GR 8,Bright,2.8469889163970947,False
+L3099429,JIC Straight Adapter,Stainless 316,-8 JIC x 3/4 NPT,NOT STATED,JIC 37,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,2.978687047958374,False
+L3120173,Threaded Rod,Steel,M8x1.25,2000 mm,Class 8.8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 8.8,Black Oxide,2.962601900100708,False
+L3038005,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,NOT STATED,Type 29,SUCCESS,Coupling,Aluminum,115 MM,X 2 LG,TYPE 29,NOT STATED,2.7162792682647705,False
+L3142383,Disposable Nitrile Gloves,Nitrile,2XL,NOT STATED,8 mil,Purple,SUCCESS,Coupling,Nitrile,8 mil,X 2 LG,NOT STATED,NOT STATED,2.651441812515259,False
+L3010536,Self-Drilling Screw,Stainless 18-8,#14,3/4 in,Flat Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.375-16,1-1/4 in,Grade 5,NOT STATED,2.8377902507781982,False
+L3206313,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,4 mil,Blue,SUCCESS,Coupling,Nitrile,4 MIL,X 2 LG,NOT STATED,NOT STATED,2.6928861141204834,False
+L3139909,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Coupling,Stainless 18-8,115 MM,80 GRIT,NOT STATED,NOT STATED,2.865729093551636,False
+L3107898,Jobber Drill Bit,Cobalt,5 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.7851762771606445,False
+L3056317,O-Ring,NOT STATED,-023,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.005842685699463,False
+L3010359,Sheet Metal Screw,Steel,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.789875030517578,False
+L3203646,Hex Cap Screw,Stainless 18-8,M5x0.8,12 mm,A2,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8350398540496826,False
+L3050860,Hex Cap Screw,Alloy Steel,M6x1.0,50 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Alloy,M6-1.0,X 50,UNPLATED,NOT STATED,2.857250928878784,False
+L3106024,Hex Cap Screw,Steel,3/4-10,6 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.900493860244751,False
+L3121741,Hex Cap Screw,Stainless 18-8,M8x1.25,40 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.822252035140991,False
+L3059416,Hex Flange Bolt,Steel,M5x0.8,30 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8358166217803955,False
+L3175295,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.878009796142578,False
+L3125726,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.850580930709839,False
+L3039030,Flap Disc,Zirconia,7 in,NOT STATED,NOT STATED,Type 29,SUCCESS,Coupling,Stainless 18-8,"7""","7""",Class 8.8,Bright,2.680967330932617,False
+L3018923,Threaded Rod,Stainless 18-8,5/16-18,36 in,18-8,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,X 2 LG,18-8,NOT STATED,3.05344820022583,False
+L3076036,Grinding Wheel,Zirconia,4-1/2 in,1/4 in,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.747873067855835,False
+L3010828,Sheet Metal Screw,Stainless 18-8,#10,1-1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8229575157165527,False
+L3118280,Coupling,Stainless 316,1/2 in NPT,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupler,SS316,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8695406913757324,False
+L3006837,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.880145072937012,False
+L3095993,Flap Disc,Ceramic,4-1/2 in,NOT STATED,40 Grit,Type 29,SUCCESS,Coupling,Ceramic,"4-1/2""",X 2 LG,TYPE 29,NOT STATED,2.8510935306549072,False
+L3000546,Flap Disc,Aluminum Oxide,4-1/2 in,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8256518840789795,False
+L3068540,O-Ring,Buna-N,-010,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,Buna,-010,70A,NOT STATED,NOT STATED,2.6377599239349365,False
+L3158764,Wood Screw,Steel,#6,1-1/4 in,Pan Head Phillips,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8883066177368164,False
+L3202299,Threaded Rod,Alloy Steel,M10x1.5,2000 mm,Class 12.9,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.961000680923462,False
+L3086694,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.874551296234131,False
+L3056520,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,2 in,NOT STATED,NOT STATED,2.752366542816162,False
+L3042341,Hex Cap Screw,NOT STATED,3/4-10,1 in,NOT STATED,Black Oxide,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,NOT STATED,2.8853275775909424,False
+L3125446,Flap Disc,Zirconia,7 in,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.80465030670166,False
+L3117348,Hex Flange Bolt,NOT STATED,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.814540386199951,False
+L3151937,Grinding Wheel,Zirconia,7 in,1/8 in,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.883129835128784,False
+L3103931,Hex Cap Screw,Steel,M10x1.5,16 mm,Class 8.8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Class 8.8,Hot-Dip Galvanized,3.0397956371307373,False
+L3028378,Hex Flange Bolt,Steel,M6x1.0,50 mm,Class 8.8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.800075054168701,False
+L3129328,Carriage Bolt,Stainless 18-8,1/2-13,6 in,18-8,Plain,SUCCESS,Carriage Bolt,Stainless 18-8,1/2-13 x 6 in,6 in,18-8,Plain,3.0560381412506104,False
+L3186658,JIC 90 Degree Elbow Adapter,NOT STATED,-8 JIC x 1 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Coupling,Stainless 18-8,.375-16,X 2 LG,GR 8,NOT STATED,2.986873149871826,False
+L3048874,Socket Head Cap Screw,Stainless 18-8,M10x1.5,70 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8480641841888428,False
+L3047157,Nylon Insert Lock Nut,NOT STATED,5/16-18,NOT STATED,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.817861318588257,False
+L3098408,Hex Cap Screw,Steel,3/4-10,1/2 in,Grade 5,Plain,SUCCESS,Hex Cap Screw,Steel,3/4-10,1-1/4 in,Grade 5,Plain,2.84649658203125,False
+L3090213,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8628475666046143,False
+L3114374,O-Ring,Buna-N,-029,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Nitrile,90A,NOT STATED,NOT STATED,NOT STATED,2.665337324142456,False
+L3021911,O-Ring,Buna-N,-017,NOT STATED,90A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.851648092269897,False
+L3073878,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8506174087524414,False
+L3016785,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.918588161468506,False
+L3004031,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Safety Glasses Amber PC Anti-Scratch,PC,,,NOT STATED,NOT STATED,2.6882801055908203,False
+L3174087,Hex Cap Screw,NOT STATED,M14x2.0,20 mm,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8395044803619385,False
+L3027542,Hex Flange Bolt,Steel,M12x1.75,50 mm,Class 10.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8303725719451904,False
+L3058405,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8306655883789062,False
+L3147715,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,NOT STATED,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.8523409366607666,False
+L3148587,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,300 mm,120 lb,NOT STATED,Natural,2.6733815670013428,False
+L3010382,JIC 90 Degree Elbow Adapter,Stainless 316,-12 JIC x 3/8 NPT,NOT STATED,JIC 37,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,2 in,Grade 8,Plain,2.861598491668701,False
+L3033563,Cable Tie,Nylon 6/6,4 in,NOT STATED,NOT STATED,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.816345453262329,False
+L3020075,Hex Cap Screw,Alloy Steel,M8x1.25,12 mm,Class 12.9,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,NOT STATED,3.015866041183472,False
+L3188157,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8547940254211426,False
+L3154290,Carriage Bolt,Steel,1/4-20,4 in,Grade 2,Zinc Plated,SUCCESS,Carriage Bolt,Stainless 18-8,1/4-20 x 4in,4 in,GR2,NOT STATED,3.064074277877808,False
+L3043196,Carriage Bolt,Alloy Steel,7/16-14,1/2 in,Grade 8,Plain,SUCCESS,Carriage Bolt,Aly Stl,".5"" LG",UNPLATED,GR8,PLAIN,2.640358686447144,False
+L3020639,Flap Disc,Zirconia,125 mm,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8639135360717773,False
+L3000513,Square End Mill,HSS,6 mm,NOT STATED,2 Flute,Uncoated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8161346912384038,False
+L3136306,Carriage Bolt,Stainless 316,7/16-14,3-1/2 in,316,Plain,SUCCESS,Carriage Bolt,Stainless 18-8,7/16-14,"X3.5""",UNPLATED,NOT STATED,3.0699026584625244,False
+L3131928,Carriage Bolt,NOT STATED,3/8-16,3/4 in,NOT STATED,Zinc Plated,SUCCESS,Carriage Bolt,Zinc,3/8-16,X 3/4 LG,NOT STATED,Zinc Plated,3.00699234008789,False
+L3055247,Disposable Nitrile Gloves,Nitrile,2XL,NOT STATED,8 mil,Black,SUCCESS,Coupling,Nitrile,2 XL,8 MIL,NOT STATED,BLACK,2.5129709243774414,False
+L3083034,Socket Head Cap Screw,NOT STATED,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,5 in,GR 8,NOT STATED,2.920008659362793,False
+L3199594,Hex Flange Bolt,NOT STATED,1/4-20,1-3/4 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8111765384674072,False
+L3191121,Carriage Bolt,Stainless 18-8,1/2-13,3 in,NOT STATED,NOT STATED,SUCCESS,Carriage Bolt,Stainless 18-8,.5-13 x 3,X 2 LG,NOT STATED,NOT STATED,3.061431169509888,False
+L3188162,Disposable Nitrile Gloves,NOT STATED,L,NOT STATED,6 mil,Blue,SUCCESS,Coupling,NITRILE,L,100/PK,NOT STATED,BLUE,2.6344363689422607,False
+L3211573,Hex Flange Bolt,Alloy Steel,#10-24,NOT STATED,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8266677856445312,False
+L3003339,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Coupling,Nylon,300 MM,120 LB,NOT STATED,NOT STATED,2.7486491203308105,False
+L3116493,Hex Nipple,Galvanized Steel,3/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8311245441436768,False
+L3063084,Cable Tie,Nylon 6/6,200 mm,NOT STATED,18 lb,Black,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8296353816986084,False
+L3074697,Nylon Insert Lock Nut,NOT STATED,7/16-14,NOT STATED,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.798022747039795,False
+L3173362,Socket Head Cap Screw,Stainless 18-8,M10x1.5,70 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.88887619972229,False
+L3057983,Hex Cap Screw,Alloy Steel,M10x1.5,30 mm,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.838218212127685,False
+L3026209,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.796590566635132,False
+L3019912,Wood Screw,Steel,#10,2 in,NOT STATED,Black Phosphate,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8115246295928955,False
+L3047194,Sheet Metal Screw,Steel,#10,1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.827308893203736,False
+L3022118,Hex Cap Screw,NOT STATED,5/8-11,6 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.625-11,"X6""",NOT STATED,NOT STATED,2.7091729640960693,False
+L3001975,Hex Cap Screw,Alloy Steel,5/16-18,1-3/4 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,X 1-3/4in,GR 8,NOT STATED,3.198204278945923,False
+L3214602,Sheet Metal Screw,NOT STATED,#10,1/2 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8865556716918945,False
+L3051098,Coupling,Brass,2 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Coupling,NOT STATED,2 in NPT,X 2 LG,150 PSI,NOT STATED,2.8958089351654053,False
+L3222035,Hex Flange Bolt,NOT STATED,3/8-16,1-1/2 in,Grade 5,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.815182447433472,False
+L3094193,Hex Cap Screw,Steel,M12x1.75,80 mm,Class 10.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,M12x80mm,80 mm,10.9,NOT STATED,2.931307077407837,False
+L3156107,Hex Cap Screw,NOT STATED,7/16-14,3/4 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.846890449523926,False
+L3006399,Carriage Bolt,NOT STATED,3/4-10,2-1/2 in,Grade 8,Zinc Plated,SUCCESS,Carriage Bolt,Zinc Plated,"X2.5""",3/4-10UNC,Class 8.8,Zinc Plated,3.093855857849121,False
+L3057502,Hex Cap Screw,NOT STATED,3/8-16,1 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,3/8-16,2 in,Grade 5,NOT STATED,2.738215446472168,False
+L3075205,Hex Flange Bolt,Alloy Steel,M12x1.75,25 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.844475030899048,False
+L3109576,Hex Cap Screw,Steel,M8x1.25,40 mm,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8363661766052246,False
+L3006889,Self-Drilling Screw,NOT STATED,#14,2 in,Hex Washer Head,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.832782506942749,False
+L3113918,JIC Straight Adapter,Stainless 316,-10 JIC x 3/4 NPT,NOT STATED,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/4-10,1-1/4 in,Grade 5,NOT STATED,3.143767833709717,False
+L3140962,O-Ring,Silicone,-020,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Silicone,90A,NOT STATED,NOT STATED,NOT STATED,2.5993056297302246,False
+L3082507,Jobber Drill Bit,HSS,24/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8546018600463867,False
+L3122598,Worm Gear Hose Clamp,Stainless 316,11-20 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Stainless 18-8,11-20 MM,X 2 LG,NOT STATED,NOT STATED,2.9913573265075684,False
+L3159981,Hex Cap Screw,Alloy Steel,3/4-10,5 in,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,3/4 UNC,5 LG,Class 8.8,NOT STATED,2.938347816467285,False
+L3036261,Hex Cap Screw,NOT STATED,1/2-13,2-1/2 in,Grade 5,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.828917980194092,False
+L3082696,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Clear,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8705503940582275,False
+L3021893,Tee,NOT STATED,1-1/2 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Coupling,Stainless 18-8,"1-1/2"" Npt",X 2 LG,150 PSI,NOT STATED,3.177447557449341,False
+L3070491,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.876930952072144,False
+L3156347,Jobber Drill Bit,HSS,4/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Oxide,4/64 in,2 in,NOT STATED,NOT STATED,2.816864490509033,False
+L3151430,Flap Disc,Ceramic,7 in,NOT STATED,40 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.871194362640381,False
+L3008312,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.826870918273926,False
+L3018086,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Cobalt,4 mm,1/Ea,NOT STATED,Bright,2.642091989517212,False
+L3166255,Hex Cap Screw,Stainless 316,3/8-16,3 in,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,2 in,Class 8.8,Plain,2.95918607711792,False
+L3146830,Carriage Bolt,Steel,3/4-10,NOT STATED,Grade 5,NOT STATED,SUCCESS,Carriage Bolt,CS (Carbon Steel),3/4-10UNC,X 2 LG,GR 5,NOT STATED,2.998199701309204,False
+L3177310,Hex Cap Screw,Steel,M12x1.75,100 mm,Class 8.8,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Class 8.8,Yellow Zinc,2.883030891418457,False
+L3032781,Flap Disc,Zirconia,4-1/2 in,NOT STATED,120 Grit,Type 29,SUCCESS,Flap Disc,Zirconia,4-1/2 in,120 Grit,Type 29,NOT STATED,2.951897382736206,False
+L3125899,JIC Straight Adapter,Steel,-12 JIC x 3/8 NPT,NOT STATED,JIC 37,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.9222235679626465,False
+L3142160,Threaded Rod,NOT STATED,M8x1.25,2000 mm,Class 8.8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8620991706848145,False
+L3197878,Hex Cap Screw,NOT STATED,M10x1.5,100 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8311634063720703,False
+L3165647,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.625-11 x 1,LG 316,Class 8.8,Plain,3.1733334064483643,False
+L3025771,Flat Washer,NOT STATED,M24,NOT STATED,DIN 125,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.866262197494507,False
+L3036444,Socket Set Screw,Alloy Steel,1/2-13,1/2 in,Cup Point,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.831895351409912,False
+L3066863,Cable Tie,Nylon 6/6,100 mm,NOT STATED,NOT STATED,Black,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.805185317993164,False
+L3041641,Split Lock Washer,Stainless 316,M6,NOT STATED,A4,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,1-1/4 in,Grade 8,NOT STATED,3.109081268310547,False
+L3057934,90 Degree Elbow,Brass,1-1/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.847250938415528,False
+L3149135,Hex Cap Screw,Alloy Steel,3/4-10,1-3/4 in,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Alloy,"3/4 x 1.75""","X1.75""",NOT STATED,NOT STATED,2.97431755065918,False
+L3009020,Hex Cap Screw,Alloy Steel,M6x1.0,60 mm,Class 12.9,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.935781717300415,False
+L3115588,Jobber Drill Bit,Carbide,14/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Carbon Steel,"14/64""",X 2 LG,CS,Black Oxide,2.7607219219207764,False
+L3142458,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.865275621414185,False
+L3032916,Flap Disc,Aluminum Oxide,5 in,NOT STATED,60 Grit,Type 29,SUCCESS,Coupling,Aluminum,5 in,60 grit,Type 29,NOT STATED,2.6747658252716064,False
+L3025098,Jobber Drill Bit,HSS,14/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,HSS,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8645710945129395,False
+L3198934,Hex Cap Screw,Steel,M16x2.0,25 mm,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8623292446136475,False
+L3181702,Hex Flange Bolt,NOT STATED,5/8-11,2 in,Grade 2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.822986602783203,False
+L3113107,Carriage Bolt,NOT STATED,3/8-16,5 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Carriage Bolt,Blk Iron,"X5""","5"" LG",GR2,NOT STATED,2.6352779865264893,False
+L3017891,Hex Flange Bolt,Steel,M10x1.5,35 mm,Class 8.8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8287839889526367,False
+L3047346,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,NOT STATED,SUCCESS,Safety Glasses,PC,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.5632588863372803,False
+L3127779,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,6 mil,Blue,SUCCESS,Coupling,Nitrile,6 MIL,X 2 LG,NOT STATED,BLUE,2.597986221313477,False
+L3109313,Hex Flange Bolt,NOT STATED,M20x2.5,20 mm,NOT STATED,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.869762659072876,False
+L3055157,Hex Cap Screw,Steel,7/16-14,3/4 in,Grade 2,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8073954582214355,False
+L3106952,Hex Cap Screw,Steel,M14x2.0,30 mm,Class 10.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.849904060363769,False
+L3088605,Cable Tie,Nylon 6/6,200 mm,NOT STATED,18 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8437983989715576,False
+L3180772,Flap Disc,Aluminum Oxide,7 in,NOT STATED,80 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.862304449081421,False
+L3123952,Jobber Drill Bit,HSS,16/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,HSS,"16/64""",X 2 LG,NOT STATED,NOT STATED,2.8380374908447266,False
+L3093170,Hex Cap Screw,NOT STATED,5/8-11,1-1/4 in,Grade 8,NOT STATED,SUCCESS,Hex Cap Screw,Steel,".625-11 x 1.25""",50,NOT STATED,NOT STATED,2.9488234519958496,False
+L3105383,Hex Flange Bolt,Steel,3/8-16,3-1/2 in,Grade 8,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.375-16,1-1/4 in,Grade 8,Bright,2.845644474029541,False
+L3091472,JIC Straight Adapter,Stainless 316,-6 JIC x 1/4 NPT,NOT STATED,JIC 37,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.921319961547852,False
+L3190776,Cable Tie,Nylon 6/6,6 in,NOT STATED,NOT STATED,Black,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.834587574005127,False
+L3053321,Hex Flange Bolt,Steel,M14x2.0,100 mm,Class 10.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.81622314453125,False
+L3176567,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,12-10 AWG,Yellow,SUCCESS,Heat Shrink Butt Splice,Nylon Insulated,12-10 AWG,NOT STATED,NOT STATED,Yellow,2.989487409591675,False
+L3063346,Flap Disc,Zirconia,7 in,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8468456268310547,False
+L3004866,Nylon Insert Lock Nut,Alloy Steel,M10x1.5,NOT STATED,Class 12.9,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.847203016281128,False
+L3002862,Hex Cap Screw,Alloy Steel,M14x2.0,60 mm,NOT STATED,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.883258581161499,False
+L3111766,Wood Screw,NOT STATED,#14,1 in,Pan Head Phillips,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.807715654373169,False
+L3217345,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,Blue,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8410816192626958,False
+L3037317,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.825886011123657,False
+L3043440,Carriage Bolt,Steel,3/4-10,1-3/4 in,Grade 2,Yellow Zinc,SUCCESS,Carriage Bolt,Steel,3/4-10 x 1-3/4 in,1-3/4 in,Grade 2,Yellow Zinc,3.173706293106079,False
+L3223044,Coupling,Brass,1-1/2 in NPT,NOT STATED,3000 PSI,NOT STATED,SUCCESS,Coupling,Stainless 18-8,1-1/2 IN NPT,3000 PSI,Class 8.8,NOT STATED,3.165294885635376,False
+L3053540,Carriage Bolt,NOT STATED,1-8,1-3/4 in,NOT STATED,Hot-Dip Galvanized,SUCCESS,Carriage Bolt,Blk Iron,X 1-3/4in,1 in,NOT STATED,NOT STATED,2.854541540145874,False
+L3100442,Cable Tie,Nylon 6/6,100 mm,NOT STATED,NOT STATED,Black,SUCCESS,Coupling,Black Iron,100 MM,X 2 LG,NOT STATED,NOT STATED,2.7497832775115967,False
+L3052222,Jobber Drill Bit,HSS,10/64 in,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Stainless 18-8,"10/64""",X 2 LG,NOT STATED,Tin Coated,3.059566020965576,False
+L3151195,Hex Cap Screw,Steel,M14x2.0,12 mm,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8311338424682617,False
+L3061200,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,4 mil,Blue,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.792048931121826,False
+L3194385,Sheet Metal Screw,Stainless 18-8,#14,2-1/2 in,Flat Head Phillips,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.800631284713745,False
+L3061754,Grinding Wheel,Zirconia,180 mm,1/4 in,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.853140354156494,False
+L3074454,Sheet Metal Screw,NOT STATED,#10,1/2 in,Pan Head Phillips,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.835881471633911,False
+L3153876,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.865905523300171,False
+L3063588,Grinding Wheel,Zirconia,125 mm,1/8 in,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.822216272354126,False
+L3161103,Hex Flange Bolt,Alloy Steel,M10x1.5,100 mm,Class 12.9,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8202688694000244,False
+L3053582,Hex Flange Bolt,Stainless 18-8,M6x1.0,60 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.856595516204834,False
+L3180134,Hex Cap Screw,Alloy Steel,M8x1.25,50 mm,Class 12.9,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.875265121459961,False
+L3123231,Hex Flange Bolt,NOT STATED,M5x0.8,NOT STATED,Class 10.9,Yellow Zinc,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8421075344085693,False
+L3017711,Flap Disc,Aluminum Oxide,115 mm,NOT STATED,60 Grit,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8305811882019043,False
+L3197653,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,UNPLATED,2.9444093704223637,False
+L3145979,Disposable Nitrile Gloves,Nitrile,XL,NOT STATED,6 mil,Blue,SUCCESS,Coupling,Nitrile,6 MIL,X 2 LG,NOT STATED,BLUE,2.6006076335906982,False
+L3147317,Safety Glasses,NOT STATED,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.864898204803467,False
+L3207698,Cable Tie,Nylon 6/6,300 mm,NOT STATED,120 lb,Natural,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.861579656600952,False
+L3211154,Square End Mill,Carbide,1/8 in,NOT STATED,2 Flute,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.838860273361206,False
+L3198095,Threaded Rod,Stainless 316,1-8,72 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,X 72in,GR 8,NOT STATED,3.039548873901367,False
+L3124301,Cable Tie,Nylon 6/6,6 in,NOT STATED,40 lb,NOT STATED,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.8385109901428223,False
+L3036387,Socket Head Cap Screw,NOT STATED,M10x1.5,70 mm,A2,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.894308567047119,False
+L3218982,Hex Flange Bolt,Stainless 316,5/16-18,1-1/2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.375-16,2 in,18-8,NOT STATED,2.9852395057678223,False
+L3201707,O-Ring,Buna-N,-036,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,NBR (Neoprene Rubber),BOX 100,X 2 LG,NOT STATED,NOT STATED,2.939135789871216,False
+L3199975,Self-Drilling Screw,Steel,#12,2-1/2 in,Flat Head Phillips,Black Phosphate,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8500189781188965,False
+L3000334,Jobber Drill Bit,HSS,28/64 in,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,HSS,.375-16,2 in,NOT STATED,NOT STATED,2.821465253829956,False
+L3191849,Hex Flange Bolt,NOT STATED,3/8-16,1/2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.375-16,2 in,Grade 5,NOT STATED,2.7234373092651367,False
+L3110775,Flap Disc,Zirconia,7 in,NOT STATED,120 Grit,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.814385414123535,False
+L3043819,Hex Flange Bolt,NOT STATED,5/16-18,1 in,Grade 8,Plain,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.913571357727051,False
+L3052610,Hex Cap Screw,Alloy Steel,5/16-18,4 in,Grade 8,Zinc Plated,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,Grade 8,Bright,2.855677366256714,False
+L3124434,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Scratch,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8166024684906006,False
+L3201432,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,Black,SUCCESS,Coupling,Nitrile,6 Mil,X 2 LG,NOT STATED,Black,2.6257216930389404,False
+L3121525,Wire Connector,Nylon,Spade Terminal #8,NOT STATED,16-14 AWG,Yellow,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.853970766067505,False
+L3182639,Grinding Wheel,Aluminum Oxide,4-1/2 in,6 mm,NOT STATED,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8122122287750244,False
+L3172764,Jobber Drill Bit,HSS,3 mm,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Jobber Drill Bit,HSS,.375-16,X 2 LG,NOT STATED,NOT STATED,2.8115522861480717,False
+L3016617,Flap Disc,Ceramic,5 in,NOT STATED,60 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8102617263793945,False
+L3140897,Hex Cap Screw,Steel,7/16-14,3 in,Grade 5,Black Oxide,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.813064813613892,False
+L3034230,Wire Connector,Nylon,Heat Shrink Butt Splice,NOT STATED,12-10 AWG,Yellow,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.843647003173828,False
+L3174938,O-Ring,Silicone,-031,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,Silicone,NOT STATED,NOT STATED,NOT STATED,NOT STATED,2.6333324909210205,False
+L3123184,Hex Flange Bolt,NOT STATED,1/4-20,1/2 in,Grade 8,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8757174015045166,False
+L3198907,Hex Cap Screw,Steel,1/2-13,3 in,Grade 2,Hot-Dip Galvanized,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.849700450897217,False
+L3002692,Cable Tie,Nylon 6/6,300 mm,NOT STATED,NOT STATED,Natural,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,Class 8.8,Bright,3.0594258308410645,False
+L3005083,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,NOT STATED,Indoor/Outdoor,SUCCESS,Coupling,Stainless 18-8,.75-10,X 2 LG,GR 8,Bright,2.89661169052124,False
+L3037107,Jobber Drill Bit,HSS,4 mm,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.375-16,2 in,NOT STATED,Black Oxide,2.746227502822876,False
+L3109189,Disposable Nitrile Gloves,Nitrile,M,NOT STATED,8 mil,Blue,SUCCESS,Coupling,Nitrile,M 8 MIL,8 MIL,NOT STATED,BLUE,2.5739192962646484,False
+L3084721,Socket Head Cap Screw,Stainless 316,5/8-11,1 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,UNPLATED,2.910001516342163,False
+L3080893,O-Ring,Buna-N,-037,NOT STATED,90A,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8766143321990967,False
+L3174411,Flap Disc,Aluminum Oxide,4-1/2 in,NOT STATED,120 Grit,Type 29,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.824180841445923,False
+L3021743,Jobber Drill Bit,Carbide,4 mm,NOT STATED,NOT STATED,TiN Coated,SUCCESS,Jobber Drill Bit,Blk Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.8351821899414062,False
+L3063838,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,Blue,SUCCESS,Coupling,NITRILE,6 MIL,BOX 100,NOT STATED,BLUE,2.6688921451568604,False
+L3120245,Threaded Rod,Steel,M12x1.75,2000 mm,Class 10.9,Zinc Plated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8087263107299805,False
+L3212562,Carriage Bolt,Alloy Steel,1/4-20,4 in,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Stainless steel (18-8),1/4-20,"4"" lg",Grd 8,Black oxide,3.021013021469116,False
+L3130758,Square End Mill,Carbide,3/8 in,NOT STATED,4 Flute,TiAlN Coated,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.852308750152588,False
+L3175614,Grinding Wheel,Zirconia,4-1/2 in,6 mm,NOT STATED,Type 27,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.8600919246673584,False
+L3071378,Cable Tie,Nylon 6/6,4 in,NOT STATED,120 lb,Black,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.80200743675232,False
+L3183790,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Indoor/Outdoor,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.781862258911133,False
+L3104501,Socket Head Cap Screw,Stainless 18-8,M10x1.5,70 mm,A2,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,3/8-16,2 in,Class 8.8,Plain,2.966287612915039,False
+L3161681,Hex Nipple,Galvanized Steel,3/4 in NPT,NOT STATED,150 PSI,NOT STATED,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.806640148162842,False
+L3029893,Jobber Drill Bit,Carbide,14/64 in,NOT STATED,NOT STATED,Black Oxide,SUCCESS,Jobber Drill Bit,Black Iron,.75-10,X 2 LG,NOT STATED,NOT STATED,2.807168245315552,False
+L3084386,Flap Disc,NOT STATED,125 mm,NOT STATED,60 Grit,NOT STATED,SUCCESS,Coupling,Stainless 18-8,M12x1.75,X 2 LG,GR 8,Bright,2.8974459171295166,False
+L3078200,O-Ring,Silicone,-037,NOT STATED,90A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,90A,NOT STATED,Class 8.8,Bright,2.781355142593384,False
+L3118861,Carriage Bolt,Steel,3/8-16,2-1/2 in,Grade 8,Black Oxide,SUCCESS,Carriage Bolt,Gr 8,.375-16,"X2-1/2""",GR 8,NOT STATED,2.8898191452026367,False
+L3205895,Hex Flange Bolt,Stainless 316,1/2-13,2 in,316,Plain,SUCCESS,Hex Cap Screw,Stainless 18-8,.75-10,5 in,GR 8,Bright,2.7859792709350586,False
+L3084205,Carriage Bolt,Stainless 18-8,1/2-13,3 in,NOT STATED,Plain,SUCCESS,Carriage Bolt,Stainless 18-8,".5-13 x 3""",X 2 LG,18-8,NOT STATED,3.181084632873535,False
+L3174876,O-Ring,EPDM,-038,NOT STATED,NOT STATED,NOT STATED,SUCCESS,Coupling,EPDM,038,not specified,NOT STATED,NOT STATED,2.5786850452423096,False
+L3103514,O-Ring,Silicone,-037,NOT STATED,70A,NOT STATED,SUCCESS,Coupling,Stainless 18-8,70A,NOT STATED,Class 8.8,Bright,2.7725255489349365,False
+L3054479,Jobber Drill Bit,Cobalt,4 mm,NOT STATED,NOT STATED,Bright,SUCCESS,Jobber Drill Bit,Blk Iron,.375-16,X 2 LG,NOT STATED,Bright,2.7766430377960205,False
+L3069941,Disposable Nitrile Gloves,Nitrile,S,NOT STATED,6 mil,Blue,SUCCESS,Coupling,Nitrile Blue,6 mil,X 2 LG,NOT STATED,NOT STATED,2.717180013656616,False
+L3115824,Safety Glasses,Polycarbonate,NOT STATED,NOT STATED,Anti-Fog,Amber,SUCCESS,Hex Cap Screw,Steel,.75-10,1-1/4 in,Grade 5,NOT STATED,2.7822866439819336,False

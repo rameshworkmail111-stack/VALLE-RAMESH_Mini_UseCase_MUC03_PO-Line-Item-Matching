@@ -1,0 +1,3 @@
+Model,Total Records,Successful Extractions,Failed Extractions,Success Rate (%),Exact Matches,Exact Match Accuracy (%),Invented Attributes,Invented Rate (%),Missing Attributes,Missing Rate (%),Average Inference Time (sec),Total Inference Time (sec)
+Qwen 2.5 1.5B (Local),1000,999,1,99.9,2,0.2,882,70.9,723,15.2,2.829,2829.49
+Gemini 3.5 Flash-Lite (Hosted),1000,487,513,48.7,18,1.8,45,3.62,2665,56.03,3.739,3739.34
