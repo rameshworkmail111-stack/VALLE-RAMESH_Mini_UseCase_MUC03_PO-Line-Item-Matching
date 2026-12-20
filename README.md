@@ -200,14 +200,12 @@ Mini_UseCase_MUC03_PO-Line-Item-Matching-main/
 │   ├── MUC03_Catalogue.csv
 │   ├── MUC03_Customer_Cross_Reference.csv
 │   ├── MUC03_Order_Lines.csv
-│   ├── MUC03_Path3_PO_Line_Matching 1.docx
-│   └── README.md
+│   └── MUC03_Path3_PO_Line_Matching 1.docx
 │
 ├── notebooks/
 │   └── VALLE RAMESH_MUC03_PO_Line_Item_Matching_Complete_Analysis.ipynb
 │
 ├── outputs/
-│   ├── .gitkeep
 │   └── predictions/
 │       └── VALLE RAMESH_MUC03_Pending_Predictions.csv
 │
@@ -217,8 +215,8 @@ Mini_UseCase_MUC03_PO-Line-Item-Matching-main/
     ├── Retrieval and hybrid matching results
     ├── Confidence-based routing results
     ├── Excel evaluation reports
-    ├── .virtual_documents/
     └── model_splits/
+        ├── README.md
         ├── pending_data.csv
         ├── test_data.csv
         ├── train_data.csv
